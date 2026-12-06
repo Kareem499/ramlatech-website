@@ -1,0 +1,62 @@
+# One-time backfill: generate backdated blog posts from backfill_topics.json.
+# Runs every 2 hours until all 96 topics are written, then becomes a no-op.
+# Trigger manually to start, or let the schedule pick it up.
+# Delete this workflow (or remove the schedule) once the backfill is complete.
+name: Blog Backfill
+
+on:
+  schedule:
+    - cron: "20 */2 * * *"   # every 2 hours at :20
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Posts to generate per run (default 3)"
+        type: number
+        default: 3
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install --quiet "anthropic>=2.12,<3" "markdown>=3.6,<4" "pyyaml>=6,<7"
+
+      - name: Generate backfill posts
+        id: gen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BLOG_MODEL: ${{ vars.BLOG_MODEL }}
+        run: |
+          BATCH="${{ inputs.batch_size }}"
+          python scripts/blog/backfill.py --batch "${BATCH:-3}"
+
+      - name: Build the blog
+        run: python scripts/blog/build.py
+
+      - name: Commit and push
+        run: |
+          git add -A blog blog.html sitemap.xml content/blog
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "ramlatech-blog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          COUNT=$(git diff --cached --name-only -- content/blog/ | wc -l | tr -d ' ')
+          git commit -m "blog(backfill): add $COUNT posts"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

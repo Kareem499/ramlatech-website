@@ -42,6 +42,22 @@ digital-transformation owners at larger organisations. Smart, busy, often not en
 - Do not write a closing sales pitch or "contact us" section — the page adds its own call to action.
 - English only.
 
+## Internal blog links
+When you mention a topic covered by another article in the blog catalog (provided
+in the prompt), link to it naturally in the text, the way Wikipedia links every
+notable concept to its own page. Aim for 3-5 internal blog links per post, plus
+the 2-3 service links above. Only link where it genuinely adds context; never
+force a link or repeat the same one twice.
+
+## Calls to action
+Weave 2-3 calls to action into the body of the article as natural, helpful suggestions:
+- After explaining something complex: "Not sure where to start? [Book a free call](/contact.html#book) and we will help you think it through."
+- When a service area comes up: "This is exactly what [our CTO on demand service](/services.html#cto) covers."
+- After a decision framework: "Need help weighing these options? [Let's talk](/contact.html#book)."
+Keep them conversational, like advice from a colleague. Never stack two in a row.
+Never put one at the very end of the post. The page already has its own CTA section
+below the article.
+
 ## Categories
 Startups · AI & Automation · Development · Security · Strategy · Budgeting · Comparisons
 

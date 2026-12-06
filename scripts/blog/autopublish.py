@@ -96,6 +96,18 @@ def all_titles() -> list[str]:
     return titles
 
 
+def blog_catalog_lines() -> list[str]:
+    """Return 'Title -> /blog/slug.html' for every post, used for interlinking prompts."""
+    lines = []
+    for f in sorted(build.CONTENT_DIR.glob("*.md")):
+        meta, _ = build.split_front_matter(f.read_text(encoding="utf-8"))
+        title = str(meta.get("title", "")).strip()
+        if title:
+            slug = re.sub(r"[^a-z0-9-]+", "-", f.stem.lower()).strip("-")
+            lines.append(f"{title} -> /blog/{slug}.html")
+    return lines
+
+
 def norm_url(u: str) -> str:
     u = u.strip().split("#", 1)[0]
     return u[:-1] if u.endswith("/") else u
@@ -140,8 +152,9 @@ def build_prompt(today: dt.date, topic: dict | None, comparison: bool, titles: l
     else:
         lines.append("Choose a fresh, specific topic from the brief's topic areas; prefer the area used least "
                      "recently in the list below.")
-    if titles:
-        lines.append("Already on the blog (do not repeat or closely overlap):\n- " + "\n- ".join(titles[-400:]))
+    catalog = blog_catalog_lines()
+    if catalog:
+        lines.append("Blog catalog (link to these when their topic comes up; do not repeat or closely overlap):\n- " + "\n- ".join(catalog[-400:]))
     reserved = [t["title"] for t in queue if not topic or t["title"] != topic["title"]]
     if reserved:
         lines.append("Reserved for future posts (do not write these now):\n- " + "\n- ".join(reserved))
