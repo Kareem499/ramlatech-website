@@ -6,7 +6,7 @@ name: Blog Backfill
 
 on:
   schedule:
-    - cron: "20 */2 * * *"   # every 2 hours at :20
+    - cron: "20 * * * *"   # every hour at :20 until backfill is done
   workflow_dispatch:
     inputs:
       batch_size:
@@ -24,7 +24,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -42,7 +42,7 @@ jobs:
           BLOG_MODEL: ${{ vars.BLOG_MODEL }}
         run: |
           BATCH="${{ inputs.batch_size }}"
-          python scripts/blog/backfill.py --batch "${BATCH:-3}"
+          python scripts/blog/backfill.py --batch "${BATCH:-30}"
 
       - name: Build the blog
         run: python scripts/blog/build.py
