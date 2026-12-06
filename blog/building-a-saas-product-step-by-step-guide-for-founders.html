@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Building a SaaS product: a step-by-step guide for founders | Ramlatech Blog</title>
+<meta name="description" content="A practical, step-by-step guide to building a SaaS product: validation, pricing, MVP scope, architecture, choosing a team, launch and running costs." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html" />
+<meta property="og:title" content="Building a SaaS product: a step-by-step guide for founders" />
+<meta property="og:description" content="A practical, step-by-step guide to building a SaaS product: validation, pricing, MVP scope, architecture, choosing a team, launch and running costs." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-02-19T06:00:00Z" />
+<meta property="article:section" content="Startups" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="Building a SaaS product: a step-by-step guide for founders" />
+<meta name="twitter:description" content="A practical, step-by-step guide to building a SaaS product: validation, pricing, MVP scope, architecture, choosing a team, launch and running costs." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Building a SaaS product: a step-by-step guide for founders",
+      "description": "A practical, step-by-step guide to building a SaaS product: validation, pricing, MVP scope, architecture, choosing a team, launch and running costs.",
+      "datePublished": "2026-02-19T06:00:00Z",
+      "url": "https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1610,
+      "articleSection": "Startups",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Startups",
+          "item": "https://ramlatech.com/blog/category/startups.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Building a SaaS product: a step-by-step guide for founders",
+          "item": "https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/startups.html">Startups</a></div>
+    <div class="post-cat teal">Startups</div>
+    <h1>Building a SaaS product: a step-by-step guide for founders</h1>
+    <div class="meta">Ramlatech Team · Feb 19, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>SaaS looks simple from the outside. You build some software once, people pay every month, and revenue keeps coming in. In practice, a SaaS product is a running service, not a finished project. Customers expect it to work every day, to get better over time and to keep their data safe. That changes how you should plan, budget and build.</p>
+<p>This guide goes through the steps in the order founders usually need to face them. You don&#x27;t have to follow it rigidly, but skipping steps tends to cost money later.</p>
+<h2>Step 1: Prove the problem is worth paying for</h2>
+<p>Before you think about features, find out whether a specific group of people has a problem painful enough to pay for every month. &quot;Would you use this?&quot; is the wrong question, because people are polite. The useful questions are:</p>
+<ul>
+<li>How do you handle this today, and what does it cost you in time or money?</li>
+<li>When did this last go wrong, and what happened?</li>
+<li>Would you pay for a fix now, before it exists?</li>
+</ul>
+<p>Pre-sales, paid pilots and letters of intent tell you far more than survey answers. We go deeper on this in our guide to <a href="/blog/validate-startup-idea-before-writing-code.html">validating your startup idea before writing code</a>.</p>
+<p><strong>Decision point:</strong> if you can&#x27;t find 10 to 20 people who describe the problem in their own words without you prompting them, keep researching before you build.</p>
+<h2>Step 2: Decide how you will charge before you decide what to build</h2>
+<p>Pricing shapes the product. Charging per user, per usage or with flat tiers all lead to different features, different limits and different billing logic. Work out early:</p>
+<ul>
+<li><strong>Who pays:</strong> the end user, their manager or a procurement team?</li>
+<li><strong>What you charge for:</strong> seats, transactions, storage, locations or outcomes?</li>
+<li><strong>Free trial or freemium:</strong> a trial suits most B2B products. Freemium only works when the free tier is cheap to serve and naturally leads people to upgrade.</li>
+<li><strong>Monthly vs annual:</strong> annual plans help cash flow, but buyers expect a discount for committing.</li>
+</ul>
+<p>Recurring revenue has its own mechanics, including churn, renewals and failed payments. Our article on <a href="/blog/how-to-build-a-subscription-based-business-from-the-ground-u.html">building a subscription-based business from the ground up</a> covers them in detail.</p>
+<h2>Step 3: Scope a small, sharp first version</h2>
+<p>Your first release should do one job very well for one type of customer. A common mistake is building the settings, integrations and dashboards that a mature product needs before anyone has used the core feature.</p>
+<p>A useful exercise is to split every idea into three buckets:</p>
+<table>
+<thead>
+<tr>
+<th>Build now</th>
+<th>Fake or do by hand</th>
+<th>Later</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The core workflow that solves the problem</td>
+<td>Onboarding (you set up accounts yourself)</td>
+<td>Advanced reporting</td>
+</tr>
+<tr>
+<td>Sign-up, login, basic roles</td>
+<td>Invoicing for your first few customers</td>
+<td>Integrations beyond the one customers need most</td>
+</tr>
+<tr>
+<td>Simple billing for self-serve plans</td>
+<td>Customer support through email</td>
+<td>Mobile apps, if the web works well enough</td>
+</tr>
+<tr>
+<td>An admin view for your own team</td>
+<td>Data imports done by your team</td>
+<td>White-labelling and custom domains</td>
+</tr>
+</tbody>
+</table>
+<p>The &quot;fake or do by hand&quot; column is where you save the most money. Doing things manually for your first customers also teaches you what to automate. For a structured approach, see <a href="/blog/how-to-scope-an-mvp-that-investors-take-seriously.html">how to scope an MVP that investors take seriously</a>.</p>
+<h2>Step 4: Get the SaaS-specific foundations right</h2>
+<p>Some technical decisions are cheap to make on day one and expensive to change later. These are the ones that matter most for SaaS.</p>
+<h3>Multi-tenancy</h3>
+<p>Multi-tenancy is how one system keeps each customer&#x27;s data separate. Most early SaaS products use a shared database where every record is tagged with the customer account it belongs to. That is simple and cost-effective. Separate databases per customer give stronger isolation and are sometimes needed for enterprise or regulated clients, but they cost more to run. Choose on purpose, because changing this later is painful.</p>
+<h3>Authentication and roles</h3>
+<p>Use a proven authentication service or library. Don&#x27;t write your own. Plan for at least owners, admins and regular users from the start, and add single sign-on later if you&#x27;re going after larger companies.</p>
+<h3>Billing</h3>
+<p>Subscription billing involves trials, upgrades, downgrades, proration, taxes, failed cards and refunds. A billing provider handles most of this for you. Our comparison of <a href="/blog/stripe-vs-paypal-vs-custom-payment-integration-what-you-actu.html">Stripe vs PayPal vs custom payment integration</a> explains which approach suits which kind of business.</p>
+<h3>Tech stack</h3>
+<p>Choose boring, well-supported technology your team already knows. The stack matters less than whether you can hire for it and maintain it. Our guide on <a href="/blog/how-to-choose-the-right-tech-stack.html">choosing the right tech stack</a> gives you a framework for deciding.</p>
+<h3>Security and data protection from day one</h3>
+<p>Business customers will ask how you protect their data, often before they sign. At a minimum you need encrypted connections, sensible password and two-factor options, backups you have actually tested restoring, access logs, and a clear policy on where data is stored. If you serve customers in the EU or certain GCC markets, data residency and privacy rules may also affect where you host.</p>
+<p>Not sure where to start with these decisions? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you think them through.</p>
+<h2>Step 5: Choose who builds it</h2>
+<p>There are roughly four ways to build a SaaS product, and each fits a different stage:</p>
+<ul>
+<li><strong>Technical co-founder:</strong> best long-term alignment, but finding the right person can take months.</li>
+<li><strong>Freelancers:</strong> flexible and often cheaper for small, clearly defined pieces of work, but you take on the coordination and the risk of key people leaving.</li>
+<li><strong>An agency or software house:</strong> a full team with design, development, QA and project management, at a higher hourly rate and with less day-to-day control.</li>
+<li><strong>An in-house team:</strong> the most control and knowledge stays in the company, but it&#x27;s the slowest and most expensive to set up.</li>
+</ul>
+<p>Many founders mix these. For example, an agency builds the first version while they hire a small in-house team to take it over. Our article on <a href="/blog/hiring-freelancers-vs-working-with-an-agency-the-real-trade.html">hiring freelancers vs working with an agency</a> sets out the trade-offs honestly.</p>
+<p>Whichever route you take, a non-technical founder needs someone on their side who can review architecture, estimates and code quality. This is exactly what <a href="/services.html#cto">our CTO on demand service</a> covers: senior technical judgement without a full-time executive salary.</p>
+<h2>Step 6: Build in short cycles and test as you go</h2>
+<p>Work in one- or two-week cycles, and finish each one with something you can click through. This keeps everyone honest about progress and lets you change direction cheaply.</p>
+<p>Good habits to insist on from the start:</p>
+<ul>
+<li><strong>Automated tests</strong> for the core workflow and for billing, which are the two places bugs cost you the most.</li>
+<li><strong>A staging environment</strong> that mirrors production, so changes get tested before customers see them.</li>
+<li><strong>Automated deployments</strong>, so releasing is routine and not a nerve-racking event.</li>
+<li><strong>Error monitoring</strong>, so you hear about problems before your customers email you.</li>
+</ul>
+<p>If you&#x27;re building a browser-based product, our <a href="/services.html#web">web development</a> team usually starts with these foundations before writing any features. They pay for themselves within the first few months.</p>
+<h2>Step 7: Launch small, then learn fast</h2>
+<p>A quiet launch to a small group of design partners beats a big public launch for almost every B2B SaaS. Give them direct access to you, watch how they use the product and fix what gets in their way.</p>
+<p>Track a handful of numbers from the start:</p>
+<ul>
+<li><strong>Activation:</strong> what share of sign-ups reach the moment where the product proves its value?</li>
+<li><strong>Retention:</strong> are accounts still active after 30, 60 and 90 days?</li>
+<li><strong>Churn:</strong> how many paying customers cancel each month, and why?</li>
+<li><strong>Time to value:</strong> how long does a new customer take to get their first useful result?</li>
+</ul>
+<p>If retention is weak, adding features rarely fixes it. Go back to the core workflow and the onboarding.</p>
+<p>Need help deciding what to measure or what to build next? <a href="/contact.html#book">Let&#x27;s talk</a>.</p>
+<h2>Step 8: Budget for running the product, not just building it</h2>
+<p>The build is only the first bill. SaaS products have ongoing costs that many founders underestimate:</p>
+<ul>
+<li>Hosting, databases, email delivery and third-party services, which grow with usage</li>
+<li>Security updates, dependency upgrades and bug fixes</li>
+<li>Customer support and onboarding time</li>
+<li>New features that customers will expect to keep paying</li>
+</ul>
+<p>A common rule of thumb is to set aside roughly 15–25% of the original build cost each year for maintenance alone, before any new features. The real figure depends on how complex the product is and how fast you&#x27;re changing it. Our guide on <a href="/blog/how-much-should-you-budget-for-ongoing-software-maintenance.html">budgeting for ongoing software maintenance</a> breaks this down further.</p>
+<h2>When not to build a SaaS product</h2>
+<p>Sometimes the honest answer is to wait. Think twice if:</p>
+<ul>
+<li><strong>Your customers really want a service, not software.</strong> If they want the problem handled for them, a tech-enabled service may make money sooner.</li>
+<li><strong>An existing tool does 80% of the job.</strong> Reselling, configuring or integrating it might be the smarter first step.</li>
+<li><strong>You can&#x27;t fund 12 to 18 months of building and running it.</strong> SaaS revenue builds slowly, and the costs start on day one.</li>
+<li><strong>Your market is too small for recurring revenue.</strong> A few high-value clients may be better served by custom projects.</li>
+</ul>
+<h2>The short version</h2>
+<ol>
+<li>Prove that people will pay for a fix to the problem.</li>
+<li>Decide on pricing before features.</li>
+<li>Scope one sharp workflow, and do everything else by hand.</li>
+<li>Get multi-tenancy, authentication, billing and security right early.</li>
+<li>Choose a build model that fits your stage, and get independent technical oversight.</li>
+<li>Build in short cycles, with tests and monitoring.</li>
+<li>Launch to a small group and track retention.</li>
+<li>Budget for the years of running the product, not just the months of building it.</li>
+</ol>
+<p>If you follow these steps in order, your first version will be smaller and cheaper, and it will be much more likely that customers keep paying for it.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>iOS vs Android: should you build for both or choose one first | Ramlatech Blog</title>
+<meta name="description" content="iOS first, Android first or both? Compare store fees, launch rules, testing effort and cross-platform options, with a simple decision framework for founders." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html" />
+<meta property="og:title" content="iOS vs Android: should you build for both or choose one first" />
+<meta property="og:description" content="iOS first, Android first or both? Compare store fees, launch rules, testing effort and cross-platform options, with a simple decision framework for founders." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-03-23T06:00:00Z" />
+<meta property="article:section" content="Comparisons" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="iOS vs Android: should you build for both or choose one first" />
+<meta name="twitter:description" content="iOS first, Android first or both? Compare store fees, launch rules, testing effort and cross-platform options, with a simple decision framework for founders." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "iOS vs Android: should you build for both or choose one first",
+      "description": "iOS first, Android first or both? Compare store fees, launch rules, testing effort and cross-platform options, with a simple decision framework for founders.",
+      "datePublished": "2026-03-23T06:00:00Z",
+      "url": "https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1529,
+      "articleSection": "Comparisons",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Comparisons",
+          "item": "https://ramlatech.com/blog/category/comparisons.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "iOS vs Android: should you build for both or choose one first",
+          "item": "https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/comparisons.html">Comparisons</a></div>
+    <div class="post-cat gold">Comparisons</div>
+    <h1>iOS vs Android: should you build for both or choose one first</h1>
+    <div class="meta">Ramlatech Team · Mar 23, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>&quot;Should we launch on iPhone or Android?&quot; is one of the first questions founders ask when a mobile app moves from idea to budget. The honest answer is that it depends less on the platforms themselves and more on who your users are, how you plan to make money and how much you can afford to maintain.</p>
+<p>Below are the three realistic options (iOS first, Android first, or both at once) and how to pick between them. Fees and rules quoted are current as of March 2026. Store prices and policies change often, so check the linked pages before you commit.</p>
+<p>A quick note: Ramlatech offers <a href="/services.html#mobile">mobile development</a> on both platforms, so we have no reason to push you toward either. Sometimes the right answer is &quot;neither yet&quot;.</p>
+<h2>First, check whether you need a native app at all</h2>
+<p>Many early products can be tested with a responsive web app, a clickable prototype or even a manual service. If you haven&#x27;t confirmed demand yet, read <a href="/blog/validate-startup-idea-before-writing-code.html">how to validate your startup idea before writing code</a> first.</p>
+<p>A native app usually earns its place when you need reliable push notifications, device features (camera, GPS, Bluetooth, biometrics, offline use), daily or weekly habitual use, or a store presence because customers search there. If none apply, a good web product may reach market faster and cheaper.</p>
+<h2>The three options at a glance</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>iOS first</th>
+<th>Android first</th>
+<th>Both at once</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Best when</strong></td>
+<td>Your target users mostly carry iPhones, or you sell subscriptions to consumers in markets where iPhone is common</td>
+<td>Your users are spread across many device brands and price points, or you serve field staff on company-issued Android devices</td>
+<td>You have a two-sided product, a B2B tool for whole teams, or an existing customer base on both platforms</td>
+</tr>
+<tr>
+<td><strong>Store account cost</strong></td>
+<td>$99 per year (Apple Developer Program)</td>
+<td>$25 once (Google Play Console)</td>
+<td>Both</td>
+</tr>
+<tr>
+<td><strong>Testing effort</strong></td>
+<td>Fewer device models to cover</td>
+<td>Wide range of screen sizes, brands and OS versions</td>
+<td>Highest, roughly double the device matrix</td>
+</tr>
+<tr>
+<td><strong>Speed to first release</strong></td>
+<td>Fast</td>
+<td>Fast, but new personal accounts face a 14-day closed test</td>
+<td>Slower unless you use a cross-platform framework</td>
+</tr>
+<tr>
+<td><strong>Main risk</strong></td>
+<td>Missing a large share of users in some markets</td>
+<td>QA load on a small team across many devices</td>
+<td>Spreading a small budget too thin</td>
+</tr>
+</tbody>
+</table>
+<h2>The facts that actually differ between the stores</h2>
+<h3>Developer accounts</h3>
+<p>Apple charges a recurring fee. <a href="https://developer.apple.com/programs/enroll/" target="_blank" rel="noopener noreferrer">Apple&#x27;s enrollment page</a> lists the Apple Developer Program at 99 USD per membership year, with prices that may vary by region. Google charges once: the <a href="https://support.google.com/googleplay/android-developer/answer/6112435?hl=en" target="_blank" rel="noopener noreferrer">Play Console help centre</a> describes &quot;a US$25 one-time registration fee&quot;.</p>
+<p>Both are small next to development costs, but put the Apple renewal in your <a href="/blog/how-much-to-budget-for-software-maintenance.html">maintenance budget</a> so it never lapses.</p>
+<h3>Launch gates</h3>
+<p>Both stores review apps and can reject them. Google adds a step for some new developers. Under its <a href="https://support.google.com/googleplay/android-developer/answer/14151465?hl=en" target="_blank" rel="noopener noreferrer">testing requirements for new personal developer accounts</a>, you must run a closed test with at least 12 opted-in testers continuously for 14 days before applying for production access.</p>
+<p>That rule targets personal accounts; a business should usually register as an organisation anyway. Either way, allow a few weeks for testing and review on both platforms.</p>
+<h3>Store commissions</h3>
+<p>If you sell digital goods or subscriptions inside the app, the stores take a cut. For smaller businesses, both offer a reduced rate:</p>
+<ul>
+<li>Apple&#x27;s <a href="https://developer.apple.com/app-store/small-business-program/" target="_blank" rel="noopener noreferrer">App Store Small Business Program</a> offers a reduced 15% commission on paid apps and in-app purchases for qualifying developers.</li>
+<li>Google&#x27;s <a href="https://play.google/intl/en_us/additional-service-fee-tier-terms/" target="_blank" rel="noopener noreferrer">15% service fee tier</a> applies to the first US$1M of earnings for developers who enrol and accept the terms.</li>
+</ul>
+<p>Fee rules have been changing in several markets because of regulation and legal settlements, so if in-app payments are central to your model, check current terms for each country you sell in. Our guide to <a href="/blog/stripe-vs-paypal-vs-custom-payment-integration-what-you-actu.html">Stripe vs PayPal vs custom payment integration</a> covers what happens when you sell physical goods or services, where the store commission usually does not apply.</p>
+<h2>When to choose iOS first</h2>
+<p>iOS first tends to make sense when:</p>
+<ul>
+<li><strong>Your early adopters are iPhone users.</strong> This varies a lot by country and audience, so don&#x27;t rely on global averages. Check data for your market and ask your waitlist what phone they use.</li>
+<li><strong>You are testing a paid consumer subscription.</strong> Many teams start on iOS to test willingness to pay. Treat that as a hypothesis, not a rule.</li>
+<li><strong>You want a smaller testing matrix.</strong> Apple ships a limited range of devices, so a small team can cover most combinations with less QA effort.</li>
+</ul>
+<p>The trade-off: you may be invisible to a large part of your market until the Android version arrives.</p>
+<h2>When to choose Android first</h2>
+<p>Android first is often the better call when:</p>
+<ul>
+<li><strong>Your users span a wide range of devices and budgets.</strong> Android runs on phones from many manufacturers at many price points, which matters if your audience is broad or price-sensitive.</li>
+<li><strong>You are building for a workforce.</strong> Delivery drivers, field technicians and warehouse teams often use company-issued Android devices, sometimes rugged ones.</li>
+</ul>
+<p>The trade-off: more device variety means more testing, because a layout that looks perfect on one phone can break on an older screen. Our <a href="/blog/the-complete-guide-to-software-testing-for-business-owners.html">guide to software testing for business owners</a> explains how to budget for this sensibly.</p>
+<h2>When to build for both from day one</h2>
+<p>Launching on both at once is right more often than founders expect, especially when:</p>
+<ul>
+<li><strong>Your product has two sides.</strong> A marketplace or delivery service fails if half your sellers or drivers can&#x27;t install it (see <a href="/blog/how-to-build-a-two-sided-marketplace-from-scratch.html">how to build a two-sided marketplace</a>).</li>
+<li><strong>You sell to companies.</strong> A B2B buyer will not accept &quot;iPhone only&quot; when half their team carries Android.</li>
+<li><strong>You already have customers.</strong> An existing customer base almost always owns both kinds of phone.</li>
+</ul>
+<h3>Cross-platform frameworks change the maths</h3>
+<p>&quot;Both&quot; used to mean two apps and roughly double the cost. Cross-platform frameworks such as Flutter and React Native let one team ship to iOS and Android from a shared codebase. For most business apps (forms, bookings, payments, dashboards) this is often the most cost-effective route.</p>
+<p>Fully native development (Swift for iOS, Kotlin for Android) still makes sense for apps that lean heavily on device hardware, demanding graphics or brand-new platform features. We compare those options in <a href="/blog/swift-vs-kotlin-choosing-between-native-ios-and-android-deve.html">Swift vs Kotlin: choosing between native iOS and Android development</a>.</p>
+<p>As a rough rule of thumb, a cross-platform app for both stores costs noticeably less than two native apps but more than one, since you still test and support two store listings. For realistic ranges, see <a href="/blog/true-cost-of-building-a-mobile-app-2026.html">the true cost of building a mobile app in 2026</a>.</p>
+<p>Not sure which approach fits your app? <a href="/contact.html#book">Book a free call</a> and we will help you think it through.</p>
+<h2>A simple decision framework</h2>
+<p>Answer these five questions in order:</p>
+<ol>
+<li><strong>Who are your first 100 users, and what phones do they carry?</strong> A short waitlist survey beats any market report.</li>
+<li><strong>Does your product need both sides of a network to work?</strong> If yes, build for both.</li>
+<li><strong>How will you make money?</strong> If through in-app digital purchases, model the store commission into pricing. For physical goods, services or B2B invoices, the platform matters less.</li>
+<li><strong>What can you afford to maintain?</strong> Every platform adds yearly OS updates and policy changes. One well-maintained app beats two neglected ones.</li>
+<li><strong>Does the app need deep hardware access or high-end graphics?</strong> If not, cross-platform is usually the sensible default.</li>
+</ol>
+<p>If your product is two-sided or sold to businesses, plan for both with a cross-platform framework. If your audience clearly leans one way and budget is tight, launch there first, measure, then expand. A focused <a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">MVP</a> on one platform that people love is a stronger position than a thin app on two.</p>
+<h2>Mistakes we see founders make</h2>
+<ul>
+<li><strong>Picking based on the founder&#x27;s own phone.</strong> It says nothing about your customers.</li>
+<li><strong>Planning the second platform &quot;later&quot; with no budget.</strong> Write down the metric that triggers the second build, and set money aside for it.</li>
+<li><strong>Underestimating store reviews.</strong> Rejections over privacy disclosures or payment rules can delay a launch by days or weeks.</li>
+<li><strong>Ignoring the regional picture.</strong> Phone preferences can differ sharply between the Gulf, the Levant and North America. If you&#x27;re expanding across borders, our guide on <a href="/blog/how-to-launch-a-tech-product-in-a-new-market.html">launching a tech product in a new market</a> covers what to check.</li>
+</ul>
+<p>If you&#x27;re comparing development partners, our checklist on <a href="/blog/how-to-evaluate-and-choose-a-mobile-app-development-company.html">how to evaluate a mobile app development company</a> will help. And if you lack technical leadership to make the call, this is exactly the kind of decision <a href="/services.html#cto">our CTO on demand service</a> covers.</p>
+<h2>The bottom line</h2>
+<p>There&#x27;s no universally right platform, only the right one for your first users, revenue model and budget. Ask users what they carry. Build for both from day one if your product is two-sided or sold to companies. Otherwise start where your audience is, keep the codebase portable, and expand when the numbers say so.</p>
+<h2>Sources</h2>
+<p><em>Researched in March 2026. Prices and features change — check each provider&#x27;s site for current details.</em></p>
+<ul>
+<li><a href="https://developer.apple.com/programs/enroll/" target="_blank" rel="noopener noreferrer">Become a member - Apple Developer Program</a></li>
+<li><a href="https://support.google.com/googleplay/android-developer/answer/6112435?hl=en" target="_blank" rel="noopener noreferrer">Get started with Play Console - Play Console Help</a></li>
+<li><a href="https://support.google.com/googleplay/android-developer/answer/14151465?hl=en" target="_blank" rel="noopener noreferrer">App testing requirements for new personal developer accounts - Play Console Help</a></li>
+<li><a href="https://developer.apple.com/app-store/small-business-program/" target="_blank" rel="noopener noreferrer">App Store Small Business Program - Apple Developer</a></li>
+<li><a href="https://play.google/intl/en_us/additional-service-fee-tier-terms/" target="_blank" rel="noopener noreferrer">Terms of Service for 15% Service Fee Tier - Google Play</a></li>
+</ul>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

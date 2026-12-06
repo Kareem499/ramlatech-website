@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A practical introduction to APIs for non-technical founders | Ramlatech Blog</title>
+<meta name="description" content="A plain-English guide to APIs for non-technical founders: what they are, key terms, hidden risks and costs, and the questions to ask before you depend on one." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html" />
+<meta property="og:title" content="A practical introduction to APIs for non-technical founders" />
+<meta property="og:description" content="A plain-English guide to APIs for non-technical founders: what they are, key terms, hidden risks and costs, and the questions to ask before you depend on one." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-02-09T06:00:00Z" />
+<meta property="article:section" content="Development" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="A practical introduction to APIs for non-technical founders" />
+<meta name="twitter:description" content="A plain-English guide to APIs for non-technical founders: what they are, key terms, hidden risks and costs, and the questions to ask before you depend on one." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "A practical introduction to APIs for non-technical founders",
+      "description": "A plain-English guide to APIs for non-technical founders: what they are, key terms, hidden risks and costs, and the questions to ask before you depend on one.",
+      "datePublished": "2026-02-09T06:00:00Z",
+      "url": "https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1725,
+      "articleSection": "Development",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Development",
+          "item": "https://ramlatech.com/blog/category/development.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "A practical introduction to APIs for non-technical founders",
+          "item": "https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/development.html">Development</a></div>
+    <div class="post-cat teal">Development</div>
+    <h1>A practical introduction to APIs for non-technical founders</h1>
+    <div class="meta">Ramlatech Team · Feb 9, 2026 · 8 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>At some point in nearly every product meeting, someone says &quot;we&#x27;ll just use their API.&quot; Heads nod and the meeting moves on. If you&#x27;re the founder who quietly wondered what that commits you to, this guide is for you.</p>
+<p>You don&#x27;t need to learn to code to make good decisions about APIs. You do need a working mental model, a handful of terms, and a short list of questions to ask. That&#x27;s what this guide covers.</p>
+<h2>What an API actually is</h2>
+<p>An API (Application Programming Interface) is an agreed way for one piece of software to ask another piece of software for something.</p>
+<p>Picture a bank&#x27;s service counter. You can&#x27;t walk into the vault. You fill in a standard form, hand it over, and get a standard response back: your balance, a confirmation or a polite refusal. The bank decides which forms exist, what information you have to provide and who is allowed to use them.</p>
+<p>An API works the same way:</p>
+<ul>
+<li><strong>The forms</strong> are the requests the API accepts, such as &quot;create a payment&quot; or &quot;get the delivery status for order 123&quot;.</li>
+<li><strong>The rules</strong> say who can ask, how often they can ask and what format the request has to be in.</li>
+<li><strong>The responses</strong> are the structured answers the other system sends back.</li>
+</ul>
+<p>The key point is that the other company stays in control. You get access to what they choose to expose, on their terms.</p>
+<h2>You already depend on APIs</h2>
+<p>Even a simple digital business usually runs on several APIs:</p>
+<ul>
+<li><strong>Payments.</strong> When your checkout charges a card, it&#x27;s calling a payment provider&#x27;s API. (We compare the main options in <a href="/blog/stripe-vs-paypal-vs-custom-payment-integration-what-you-actu.html">Stripe vs PayPal vs custom payment integration</a>.)</li>
+<li><strong>Maps and location.</strong> Delivery tracking and store finders usually call a mapping API.</li>
+<li><strong>Messaging.</strong> SMS codes, WhatsApp notifications and transactional emails all go out through APIs.</li>
+<li><strong>Sign-in.</strong> &quot;Log in with Google&quot; or &quot;Sign in with Apple&quot; is an API handshake.</li>
+<li><strong>Your own product.</strong> If you have a mobile app, it almost certainly talks to your backend through an API you own.</li>
+</ul>
+<p>When one system pushes data into another automatically, for example new orders flowing into your accounting software, that&#x27;s an <strong>API integration</strong>. We cover the business case for these in <a href="/blog/what-is-an-api-integration-and-why-does-your-business-need-o.html">What is an API integration and why does your business need one</a>.</p>
+<h2>The vocabulary you&#x27;ll hear</h2>
+<p>You don&#x27;t need to master these terms. Recognising them is enough to follow the conversation and ask better questions.</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Plain-English meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Endpoint</strong></td>
+<td>One specific &quot;form&quot; the API offers, such as &quot;list customers&quot;</td>
+</tr>
+<tr>
+<td><strong>Request / response</strong></td>
+<td>The question your system sends and the answer it gets back</td>
+</tr>
+<tr>
+<td><strong>API key / token</strong></td>
+<td>A secret credential proving who is asking. Treat it like a password</td>
+</tr>
+<tr>
+<td><strong>Authentication</strong></td>
+<td>How the API checks that you are who you say you are</td>
+</tr>
+<tr>
+<td><strong>Rate limit</strong></td>
+<td>How many requests you can make in a given period before you&#x27;re slowed down or blocked</td>
+</tr>
+<tr>
+<td><strong>Webhook</strong></td>
+<td>The reverse direction: the other system notifies <em>you</em> when something happens, such as &quot;payment succeeded&quot;</td>
+</tr>
+<tr>
+<td><strong>Documentation</strong></td>
+<td>The manual developers read to use the API. Its quality matters a lot</td>
+</tr>
+<tr>
+<td><strong>SDK</strong></td>
+<td>A ready-made code library that makes an API easier to use in a given language</td>
+</tr>
+<tr>
+<td><strong>Versioning / deprecation</strong></td>
+<td>APIs change over time. Old versions eventually get switched off, usually with notice</td>
+</tr>
+<tr>
+<td><strong>REST, JSON</strong></td>
+<td>The most common style and data format for modern APIs. When you hear them, it usually means &quot;standard and well understood&quot;</td>
+</tr>
+</tbody>
+</table>
+<h2>Using APIs vs building your own</h2>
+<p>There are two quite different situations, and founders often mix them up.</p>
+<h3>Consuming other people&#x27;s APIs</h3>
+<p>This is the most common case. You plug into a payment provider, a shipping company or an AI model instead of building that capability yourself. It&#x27;s usually the right call, because rebuilding what a specialist already offers is rarely a good use of an early-stage budget.</p>
+<p>The trade-off is dependency. Your product now relies on another company&#x27;s uptime, pricing and roadmap.</p>
+<h3>Exposing your own API</h3>
+<p>You build your own API when other software needs to talk to yours. Typical reasons:</p>
+<ul>
+<li>Your web app and mobile app need to share the same data and business logic.</li>
+<li>Partners or large customers want to connect their systems to yours.</li>
+<li>Your product <em>is</em> the API, for example a data or infrastructure service.</li>
+</ul>
+<p>A fair warning: a <strong>public</strong> API, one that outside developers use, is a product in its own right. It needs documentation, support, versioning and security reviews. If you&#x27;re still finding product-market fit, a private API for your own apps is usually enough. Build the public one when real customers ask for it, not before.</p>
+<p>Deciding between buying, integrating and building is often where founders get stuck. Not sure where to start? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you think it through.</p>
+<h2>Questions to ask before you depend on an API</h2>
+<p>Before your team builds a feature on top of someone else&#x27;s API, get answers to these questions. Ten minutes of checking can save months of rework.</p>
+<ol>
+<li><strong>How is it priced?</strong> Per request, per user, per transaction or a flat tier? Model what it costs at today&#x27;s volume and at ten times today&#x27;s volume.</li>
+<li><strong>What are the rate limits?</strong> Will a busy sales day or a marketing campaign push you over them?</li>
+<li><strong>Is it available where you operate?</strong> This matters a lot in the Levant and the GCC. Some payment, messaging and identity services aren&#x27;t offered in every country, or have different requirements by region. Check before you design around them.</li>
+<li><strong>How reliable is it?</strong> Does the provider publish a status page and incident history? What happens to your product when the API goes down?</li>
+<li><strong>How good is the documentation?</strong> Poor docs mean slower development and more bugs. Ask your developer to skim them before you commit.</li>
+<li><strong>How do they handle change?</strong> How much notice do they give before switching off old versions?</li>
+<li><strong>Who owns the data?</strong> Read the terms on how they store, use and share data passing through their system, especially customer data.</li>
+<li><strong>Is there a way out?</strong> If you had to switch providers, how hard would it be?</li>
+</ol>
+<h2>The hidden costs nobody mentions</h2>
+<p>APIs look cheap on the pricing page. The real costs tend to show up later:</p>
+<ul>
+<li><strong>Integration effort.</strong> Connecting to an API is rarely a single afternoon. Handling errors, retries, edge cases and testing all take time.</li>
+<li><strong>Ongoing maintenance.</strong> When the provider releases a new version or retires an old one, someone has to update your code. Build this into your budget. Our guide on <a href="/blog/how-much-should-you-budget-for-ongoing-software-maintenance.html">budgeting for ongoing software maintenance</a> covers how to plan for it.</li>
+<li><strong>Price changes.</strong> Providers can and do change their pricing. A feature that&#x27;s cheap today might not be in two years.</li>
+<li><strong>Lock-in.</strong> The more deeply your product depends on one provider&#x27;s quirks, the more a switch will cost.</li>
+</ul>
+<p>A good habit is to ask your developers to wrap third-party APIs in a thin layer of your own code. Then if you change providers, you replace one component instead of rewriting the whole product. It&#x27;s a small, cheap step that goes a long way towards <a href="/blog/how-to-future-proof-your-software-architecture.html">future-proofing your architecture</a>. It also connects to the wider list of <a href="/blog/hidden-costs-in-software-projects-nobody-warns-you-about.html">hidden costs in software projects</a> worth knowing about.</p>
+<h2>Security basics for founders</h2>
+<p>APIs are a common way into a company&#x27;s systems, so a few basics are worth insisting on even if you never read a line of code:</p>
+<ul>
+<li><strong>API keys are passwords.</strong> They should never be shared in chat, pasted into documents or committed to code repositories.</li>
+<li><strong>Keep secrets off the device.</strong> Keys that grant powerful access should live on your server, not inside a mobile app or website, where they can be extracted. Our guide to <a href="/blog/how-to-protect-your-mobile-app-from-common-security-threats.html">protecting your mobile app from common security threats</a> explains why.</li>
+<li><strong>Give the minimum access needed.</strong> If a key only needs to read orders, it shouldn&#x27;t be able to issue refunds.</li>
+<li><strong>Rotate keys</strong> when someone leaves the team or a key might have been exposed.</li>
+<li><strong>Verify webhooks.</strong> Your system should confirm that incoming notifications really come from the provider. Otherwise anyone could send a fake &quot;payment succeeded&quot; message.</li>
+</ul>
+<p>If you&#x27;re building your own API, the same principles apply in reverse: authenticate every request, limit what each user can see, and log access so you can investigate problems.</p>
+<h2>How to talk to your developers about APIs</h2>
+<p>You don&#x27;t need to direct the technical work, but asking good questions keeps a project honest. Try these:</p>
+<ul>
+<li>&quot;Which external APIs does this feature depend on, and what happens if one of them is down?&quot;</li>
+<li>&quot;What will these APIs cost us at our expected volume next year?&quot;</li>
+<li>&quot;Where are our API keys stored, and who has access to them?&quot;</li>
+<li>&quot;If we had to switch this provider, how much work would it be?&quot;</li>
+<li>&quot;Is our own API documented well enough for a new developer, or a partner, to use?&quot;</li>
+</ul>
+<p>If those questions get vague answers, that&#x27;s useful information too. Sometimes the gap is a missing architecture decision rather than missing code, and an experienced technical lead can close it quickly. That&#x27;s exactly what <a href="/services.html#cto">our CTO on demand service</a> covers for companies without a full-time CTO.</p>
+<h2>When an API isn&#x27;t the answer</h2>
+<p>APIs are powerful, but they aren&#x27;t always needed:</p>
+<ul>
+<li><strong>Low volume, simple tasks.</strong> If you export one spreadsheet a week, an automated integration may cost more to build and maintain than it saves. Start with the steps in <a href="/blog/automating-repetitive-business-tasks-where-to-start.html">automating repetitive business tasks</a> and only automate what&#x27;s actually painful.</li>
+<li><strong>Off-the-shelf connectors already exist.</strong> Many tools connect to each other out of the box or through automation platforms, with no custom code needed.</li>
+<li><strong>The provider&#x27;s API is too limited.</strong> If the API doesn&#x27;t expose the data you need, no amount of development will fix that. You may need a different tool or <a href="/services.html#custom">custom software</a> built around your workflow.</li>
+</ul>
+<p>Need help weighing up whether to integrate, automate or build? <a href="/contact.html#book">Let&#x27;s talk</a>.</p>
+<h2>The short version</h2>
+<p>An API is a contract between two pieces of software. Using other companies&#x27; APIs lets a small team ship features that would otherwise take years to build. The price is dependency, so go in with your eyes open: check pricing, limits, regional availability, reliability and your way out. Treat API keys like passwords. Build a public API of your own only when customers actually need one.</p>
+<p>With that model in your head, the next time someone says &quot;we&#x27;ll just use their API,&quot; you&#x27;ll know which questions to ask before anyone nods.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

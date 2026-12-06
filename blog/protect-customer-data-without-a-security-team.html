@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to protect customer data without a dedicated security team | Ramlatech Blog</title>
+<meta name="description" content="A practical guide for founders and SMEs: how to protect customer data with no security team, from data mapping and access control to vendors and incidents." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/protect-customer-data-without-a-security-team.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/protect-customer-data-without-a-security-team.html" />
+<meta property="og:title" content="How to protect customer data without a dedicated security team" />
+<meta property="og:description" content="A practical guide for founders and SMEs: how to protect customer data with no security team, from data mapping and access control to vendors and incidents." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-04-13T06:00:00Z" />
+<meta property="article:section" content="Security" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="How to protect customer data without a dedicated security team" />
+<meta name="twitter:description" content="A practical guide for founders and SMEs: how to protect customer data with no security team, from data mapping and access control to vendors and incidents." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to protect customer data without a dedicated security team",
+      "description": "A practical guide for founders and SMEs: how to protect customer data with no security team, from data mapping and access control to vendors and incidents.",
+      "datePublished": "2026-04-13T06:00:00Z",
+      "url": "https://ramlatech.com/blog/protect-customer-data-without-a-security-team.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/protect-customer-data-without-a-security-team.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1606,
+      "articleSection": "Security",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Security",
+          "item": "https://ramlatech.com/blog/category/security.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How to protect customer data without a dedicated security team",
+          "item": "https://ramlatech.com/blog/protect-customer-data-without-a-security-team.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/security.html">Security</a></div>
+    <div class="post-cat navy">Security</div>
+    <h1>How to protect customer data without a dedicated security team</h1>
+    <div class="meta">Ramlatech Team · Apr 13, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Most growing companies don&#x27;t have a security team. They do have customer names, emails, phone numbers, addresses, payment details and order histories, often spread across a dozen tools. Your customers trust you with that data whether or not you have a security budget.</p>
+<p>You don&#x27;t need a security department to protect it well. Most real-world data exposure comes from a few predictable gaps: weak logins, too many people with access, forgotten copies of data, unpatched software and vendors nobody checked. Close those and you&#x27;ve dealt with most of your risk.</p>
+<p>Below is a practical order of work for a founder, operations lead or product owner who has been handed &quot;security&quot; on top of their actual job.</p>
+<h2>Step 1: Know what customer data you actually hold</h2>
+<p>You can&#x27;t protect data you don&#x27;t know you have. Before you buy any tools, spend an afternoon making a simple inventory. A spreadsheet is enough.</p>
+<p>For each system, write down:</p>
+<ul>
+<li><strong>What customer data it holds</strong> (contact details, payment info, ID documents, health or financial details, behavioural data)</li>
+<li><strong>Where it lives</strong> (your app database, CRM, email marketing tool, accounting software, shared drives, spreadsheets on laptops)</li>
+<li><strong>Who can access it</strong> (named people, not &quot;the team&quot;)</li>
+<li><strong>Who the vendor is</strong> and where they store data</li>
+<li><strong>How long you keep it</strong></li>
+</ul>
+<p>Most companies are surprised by the result. Customer exports sitting in someone&#x27;s downloads folder, old CSVs in shared drives and test databases filled with real customer records turn up again and again. These forgotten copies are often your biggest risk, because nobody is looking after them.</p>
+<h2>Step 2: Collect less, keep less</h2>
+<p>The cheapest data to protect is data you never stored. Go through your inventory and ask:</p>
+<ul>
+<li>Do we need this field at all? (Do you really need date of birth, or just confirmation the customer is over 18?)</li>
+<li>Can a provider hold it instead of us? Card details are the classic example. Let your payment provider store them so your systems never see the full number. We cover the options in <a href="/blog/stripe-vs-paypal-vs-custom-payment-integration-what-you-actu.html">Stripe vs PayPal vs custom payment integration</a>.</li>
+<li>When can we delete it? Set a simple retention rule, such as removing inactive leads after a set period, and put a recurring reminder in someone&#x27;s calendar to apply it.</li>
+</ul>
+<p>Data minimisation is also central to privacy laws like the GDPR and to the newer data protection laws across the GCC. If you serve European customers, our <a href="/blog/gdpr-compliance-for-software-companies-a-practical-guide.html">practical guide to GDPR compliance</a> goes deeper. For anything specific to your jurisdiction, a short session with a local privacy lawyer is money well spent.</p>
+<h2>Step 3: Lock down who can get in</h2>
+<p>Compromised accounts are one of the most common ways customer data leaks. Fortunately, access control is also where you get the biggest return for the least effort.</p>
+<h3>Turn on two-factor authentication everywhere</h3>
+<p>Start with email, then your cloud provider, CRM, payment dashboard, code repository and any admin panel. If a tool holds customer data and supports 2FA, make it mandatory. Use an authenticator app or hardware key rather than SMS where you can. Our post on <a href="/blog/two-factor-authentication-a-small-step-that-blocks-most-atta.html">two-factor authentication</a> explains why this one step matters so much.</p>
+<h3>Use a password manager for the whole team</h3>
+<p>Shared passwords in chat messages or spreadsheets are a quiet disaster waiting to happen. A business password manager lets people share access without seeing or reusing the actual password, and lets you revoke it in one click.</p>
+<h3>Give people the least access they need</h3>
+<p>Your support agent probably needs to see a customer&#x27;s order history. They probably don&#x27;t need to export the entire customer list. Review admin rights in every system and cut them back. Admin accounts should be rare and named.</p>
+<h3>Make offboarding a checklist, not a memory exercise</h3>
+<p>When someone leaves, including freelancers and agencies, remove their access the same day. Keep a written list of every system to check. Former contractors who still have working logins are a very common, very avoidable gap.</p>
+<h2>Step 4: Lean on your providers, but verify them</h2>
+<p>Without a security team, much of your protection comes from the vendors you choose. A reputable cloud host, CRM or payment provider employs security specialists you could never afford to hire. That&#x27;s a real advantage, as long as you understand where their responsibility ends and yours begins.</p>
+<p>Your provider secures their infrastructure. You&#x27;re still responsible for how you configure it: who has access, whether storage is public, whether backups are on, and whether logging is enabled. Misconfiguration, not provider failure, is behind many cloud data exposures. Our <a href="/blog/securing-your-cloud-infrastructure-a-practical-checklist.html">cloud infrastructure security checklist</a> walks through the settings worth checking.</p>
+<p>When you pick a new tool that will touch customer data, ask a few basic questions:</p>
+<ul>
+<li>Do they support 2FA and single sign-on?</li>
+<li>Where is data stored, and can you choose the region?</li>
+<li>Do they have an independent security certification or audit report?</li>
+<li>Can you export and fully delete your data if you leave?</li>
+<li>Will they sign a data processing agreement?</li>
+</ul>
+<p>The same applies to development partners. Before you give any agency or freelancer access to production data, follow the steps in <a href="/blog/how-to-do-due-diligence-before-hiring-a-software-vendor.html">how to do due diligence before hiring a software vendor</a>.</p>
+<p>Not sure where to start with your own setup? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you work out which gaps to close first.</p>
+<h2>Step 5: Encrypt, back up and keep things updated</h2>
+<p>These are the technical basics. If you work with developers or an agency, ask them to confirm each one in writing.</p>
+<ul>
+<li><strong>Encryption in transit:</strong> every website, app and API uses HTTPS. No exceptions.</li>
+<li><strong>Encryption at rest:</strong> databases, backups and laptops are encrypted. Most cloud providers and modern operating systems make this a setting, not a project.</li>
+<li><strong>Backups:</strong> automatic, stored separately from the main system, and actually tested. A backup you&#x27;ve never restored is a hope, not a backup.</li>
+<li><strong>Updates:</strong> operating systems, plugins, frameworks and libraries are patched regularly. Out-of-date WordPress plugins and abandoned dependencies are frequent entry points.</li>
+<li><strong>No real customer data in testing:</strong> developers should work with fake or anonymised data, not copies of production.</li>
+<li><strong>Logging:</strong> you can see who accessed or exported customer data, and when.</li>
+</ul>
+<h2>Step 6: Train your people (briefly and often)</h2>
+<p>Your team is both your weakest point and your best early warning system. Phishing emails that steal login details remain one of the most common ways attackers get in. Short, regular reminders work better than a single annual training session. Our guide on <a href="/blog/how-to-protect-your-team-from-phishing-attacks.html">protecting your team from phishing</a> has a ready-made approach.</p>
+<p>Also make it safe to report mistakes. If someone clicks a bad link, you want to hear about it in five minutes, not discover it five weeks later because they were afraid to say anything.</p>
+<h2>Step 7: Decide now what you&#x27;ll do if something goes wrong</h2>
+<p>A one-page incident plan is worth more than a thick policy nobody reads. It should answer:</p>
+<ol>
+<li>Who is the first person to call, and who is their backup?</li>
+<li>How do we lock things down quickly (reset passwords, revoke tokens, take a system offline)?</li>
+<li>Who contacts affected customers, and who decides what we tell them?</li>
+<li>Which laws or contracts require us to notify regulators or partners, and how quickly?</li>
+<li>Which outside expert can we call for help?</li>
+</ol>
+<p>Write it before you need it. During an incident, nobody thinks clearly.</p>
+<h2>Where to put your limited time first</h2>
+<p>If you only have a few hours a month, prioritise like this:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Effort</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mandatory 2FA on email and key systems</td>
+<td>Low</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>Password manager for the team</td>
+<td>Low</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Same-day offboarding checklist</td>
+<td>Low</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Data inventory and deleting stray copies</td>
+<td>Medium</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Review admin and export permissions</td>
+<td>Medium</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Confirm encryption, backups and patching with developers</td>
+<td>Medium</td>
+<td>High</td>
+</tr>
+<tr>
+<td>One-page incident plan</td>
+<td>Low</td>
+<td>Medium to high</td>
+</tr>
+<tr>
+<td>Vendor security questions for new tools</td>
+<td>Low, ongoing</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<p>If you want a broader foundation alongside this list, <a href="/blog/cybersecurity-basics-every-small-business-needs-to-know.html">cybersecurity basics every small business needs to know</a> covers the wider picture.</p>
+<h2>Give security an owner, even a part-time one</h2>
+<p>&quot;Everyone is responsible&quot; usually means nobody is. Name one person as the owner of customer data protection. They don&#x27;t need to be technical. Their job is to keep the inventory current, run the quarterly access review, chase updates and own the incident plan.</p>
+<p>Set aside a regular slot for it, such as a couple of hours a month plus a deeper review each quarter. Treat it like bookkeeping: unglamorous, recurring and much cheaper than the alternative.</p>
+<h2>When to bring in outside help</h2>
+<p>There&#x27;s a point where good habits stop being enough. Signs you&#x27;ve reached it:</p>
+<ul>
+<li>You&#x27;re handling sensitive data such as payments, health information, financial records or identity documents</li>
+<li>Enterprise customers or partners are sending you security questionnaires you can&#x27;t confidently answer</li>
+<li>You&#x27;re preparing for an audit, certification or fundraising due diligence</li>
+<li>Your product is growing faster than anyone&#x27;s ability to review how it handles data</li>
+</ul>
+<p>At that stage you don&#x27;t necessarily need a full-time hire. A fractional technical leader can set direction and hold developers accountable, which is the idea behind <a href="/services.html#cto">our CTO on demand service</a>. Targeted reviews, penetration tests and remediation work are what our <a href="/services.html#security">cybersecurity service</a> covers. If an audit is coming up, start with <a href="/blog/how-to-prepare-your-business-for-a-cybersecurity-audit.html">how to prepare your business for a cybersecurity audit</a>.</p>
+<p>Weighing a part-time owner against outside support? <a href="/contact.html#book">Let&#x27;s talk it through</a>.</p>
+<h2>The short version</h2>
+<p>Protecting customer data without a security team comes down to a few things: know what you hold, keep less of it, control who can get in, choose and configure vendors carefully, cover the technical basics, train your people and have a plan. None of it requires a large budget. It requires someone who owns it and keeps doing it month after month.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/what-is-cloud-computing-plain-english-guide.html">What is cloud computing: a plain English guide for business owners<span>Apr 9, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

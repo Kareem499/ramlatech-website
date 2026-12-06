@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to choose the right tech stack for your next project | Ramlatech Blog</title>
+<meta name="description" content="A practical guide for founders and product leaders on choosing a tech stack: the questions to ask, sensible defaults, red flags and when not to build custom." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html" />
+<meta property="og:title" content="How to choose the right tech stack for your next project" />
+<meta property="og:description" content="A practical guide for founders and product leaders on choosing a tech stack: the questions to ask, sensible defaults, red flags and when not to build custom." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-02-16T06:00:00Z" />
+<meta property="article:section" content="Development" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="How to choose the right tech stack for your next project" />
+<meta name="twitter:description" content="A practical guide for founders and product leaders on choosing a tech stack: the questions to ask, sensible defaults, red flags and when not to build custom." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to choose the right tech stack for your next project",
+      "description": "A practical guide for founders and product leaders on choosing a tech stack: the questions to ask, sensible defaults, red flags and when not to build custom.",
+      "datePublished": "2026-02-16T06:00:00Z",
+      "url": "https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1565,
+      "articleSection": "Development",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Development",
+          "item": "https://ramlatech.com/blog/category/development.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How to choose the right tech stack for your next project",
+          "item": "https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/development.html">Development</a></div>
+    <div class="post-cat teal">Development</div>
+    <h1>How to choose the right tech stack for your next project</h1>
+    <div class="meta">Ramlatech Team · Feb 16, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Founders often treat the tech stack as a purely technical decision and leave it to whoever writes the first line of code. Others go the other way and lose weeks reading framework comparisons. The truth sits in between. Most modern technologies can build most products. Your stack still decides how fast you ship, who you can hire, what you pay for hosting and maintenance, and how painful it is to change direction later.</p>
+<p>This guide gives you a practical way to make that choice, or to judge the choice someone else proposes, even if you don&#x27;t write code yourself.</p>
+<h2>What a &quot;tech stack&quot; actually means</h2>
+<p>A tech stack is the set of technologies your product is built and run on. For most web and mobile products, it has five layers:</p>
+<ul>
+<li><strong>Frontend:</strong> what users see and touch. On the web this is usually a JavaScript framework. On mobile it&#x27;s either native code or a cross-platform framework.</li>
+<li><strong>Backend:</strong> the server-side logic. It handles business rules, user accounts, payments and anything users shouldn&#x27;t be able to tamper with.</li>
+<li><strong>Database:</strong> where your data lives and how it&#x27;s organised.</li>
+<li><strong>Infrastructure and hosting:</strong> the servers or cloud services your product runs on, plus the tools that deploy it.</li>
+<li><strong>Third-party services:</strong> payments, email, maps, analytics, authentication and AI models. You plug these in rather than build them.</li>
+</ul>
+<p>You don&#x27;t need to master each layer. What you do need is to understand that each one is a separate decision with its own trade-offs, and that the layers have to work well together.</p>
+<h2>Start with the problem, not the technology</h2>
+<p>The most common mistake is picking a stack because it&#x27;s popular, because a developer you like enjoys it, or because a competitor uses it. Begin by writing down a few plain facts about the project:</p>
+<ul>
+<li>What are you building? A customer-facing app, an internal tool, a marketplace, a content site?</li>
+<li>Who uses it, on which devices, and how often?</li>
+<li>What does version one need to do, and what can wait?</li>
+<li>What does it need to connect to? Your accounting system, CRM, payment provider or government services?</li>
+</ul>
+<p>If you haven&#x27;t already, a short planning exercise pays for itself here. Our guide on <a href="/blog/how-to-plan-a-software-project-from-scratch.html">how to plan a software project from scratch</a> walks through it step by step.</p>
+<h2>Seven questions that point to the right stack</h2>
+<h3>1. How quickly do you need to launch?</h3>
+<p>If you&#x27;re testing an idea, launch speed matters more than elegance. Mature frameworks with lots of ready-made components, or managed backends that handle logins and databases for you, can cut weeks off an MVP. Our comparison of <a href="/blog/supabase-vs-firebase-vs-custom-backend-what-scales-with-you.html">Supabase vs Firebase vs a custom backend</a> covers when that shortcut makes sense and when it backfires.</p>
+<h3>2. Who will maintain it in two years?</h3>
+<p>This question gets overlooked more than any other. A stack is only as good as the people you can find to work on it. Before you commit, check the hiring market in the places you actually plan to hire, whether that&#x27;s the Levant, the GCC or North America. A niche language might be technically brilliant and still leave you stuck when your only developer moves on.</p>
+<h3>3. What scale do you realistically expect?</h3>
+<p>Be honest. Most products never face the traffic problems their founders worry about on day one. A well-built application on a mainstream stack can serve a lot of users before it needs anything exotic. Design for the next 12 to 24 months, and keep the architecture tidy enough to evolve after that.</p>
+<h3>4. Which platforms matter?</h3>
+<p>Web only, mobile only, or both? If you need iOS and Android, you&#x27;ll choose between building native apps separately and using one cross-platform codebase. That decision shapes your budget more than almost anything else. Our article on <a href="/blog/ios-vs-android-should-you-build-for-both-or-choose-one-first.html">iOS vs Android</a> helps you decide whether you even need both at launch.</p>
+<h3>5. What are your data and compliance requirements?</h3>
+<p>If you handle health, financial or personal data, or serve customers in markets with data residency rules, your hosting and database choices may be narrowed for you. Find this out early. Moving a live product to a different cloud region or provider later is expensive.</p>
+<h3>6. What does it cost to run, not just to build?</h3>
+<p>Licensing fees, hosting, paid third-party services and the developer time needed to keep everything updated add up. A cheaper stack to build can be a more expensive stack to own. Even &quot;free&quot; open-source tools come with licence terms you should understand.</p>
+<h3>7. What does your team already know?</h3>
+<p>If you have developers, their existing skills carry real weight. A team that is fluent in a &quot;good enough&quot; stack will usually ship faster and with fewer bugs than the same team learning an &quot;ideal&quot; one on your budget.</p>
+<p>Not sure how to weigh these for your situation? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you think it through.</p>
+<h2>Sensible starting points by project type</h2>
+<p>These aren&#x27;t rules, just reasonable defaults that many teams start from. Your answers to the questions above should overrule them.</p>
+<table>
+<thead>
+<tr>
+<th>Project type</th>
+<th>Sensible starting point</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marketing or content site</td>
+<td>A CMS or website builder</td>
+<td>Over-engineering something that doesn&#x27;t need custom code</td>
+</tr>
+<tr>
+<td>Early-stage MVP</td>
+<td>A mainstream web framework plus a managed backend</td>
+<td>Getting locked into a platform you&#x27;ll outgrow</td>
+</tr>
+<tr>
+<td>B2B SaaS product</td>
+<td>A mainstream frontend framework, a well-supported backend language, a relational database</td>
+<td>Splitting into many small services too early</td>
+</tr>
+<tr>
+<td>Mobile app for both platforms</td>
+<td>A cross-platform framework, unless you need heavy device features</td>
+<td>Performance-sensitive features that need native code</td>
+</tr>
+<tr>
+<td>Internal tool</td>
+<td>Low-code tools or a simple web app</td>
+<td>Tools that can&#x27;t connect to your existing systems</td>
+</tr>
+<tr>
+<td>Data-heavy or AI product</td>
+<td>A stack with strong data and machine learning libraries</td>
+<td>Building models when an existing API would do</td>
+</tr>
+</tbody>
+</table>
+<p>For the layer-by-layer details, see our comparisons of <a href="/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html">React vs Angular vs Vue</a> and <a href="/blog/mongodb-vs-postgresql-choosing-the-right-database-for-your-p.html">MongoDB vs PostgreSQL</a>.</p>
+<h2>Boring is a feature</h2>
+<p>Experienced engineers tend to pick &quot;boring&quot; technology on purpose: well-established tools with large communities, good documentation and years of fixed bugs behind them. The new framework everyone is talking about might be great, but early adopters pay for that with missing features, breaking changes and fewer people who can help.</p>
+<p>A useful rule of thumb is to spend your innovation budget on the parts of the product that set you apart and use proven tools for everything else. Your customers won&#x27;t care which framework renders your login page.</p>
+<h2>Red flags in a stack proposal</h2>
+<p>When an agency, freelancer or new hire suggests a stack, look out for these warning signs:</p>
+<ul>
+<li><strong>One stack for every project.</strong> If a vendor proposes the same technology regardless of what you&#x27;re building, they&#x27;re selling what they know, not what you need.</li>
+<li><strong>Complexity on day one.</strong> Microservices, container orchestration and multiple databases for a product with no users yet usually mean higher costs and slower progress.</li>
+<li><strong>Too many languages.</strong> Every extra language or framework is another skill you need to hire for.</li>
+<li><strong>Choices justified by benchmarks alone.</strong> Raw speed rarely decides whether a business product succeeds. Developer productivity and reliability matter more.</li>
+<li><strong>No answer to &quot;who maintains this?&quot;</strong> If nobody can explain how updates, security patches and hosting will be handled, expect <a href="/blog/what-is-technical-debt-and-how-to-stop-it-from-sinking-your.html">technical debt</a> to build up quickly.</li>
+</ul>
+<h2>Questions to ask whoever proposes the stack</h2>
+<p>You don&#x27;t need to be technical to have a useful conversation. Ask:</p>
+<ol>
+<li>Why this stack for <em>this</em> project, rather than the alternatives you considered?</li>
+<li>How easy is it to hire developers for it in our target markets?</li>
+<li>What will hosting and third-party services roughly cost each month at launch, and at ten times our launch usage?</li>
+<li>Which parts could we swap out later without a full rebuild?</li>
+<li>Are there licensing terms we should know about?</li>
+<li>What would make you recommend a different stack?</li>
+</ol>
+<p>Good partners welcome these questions and give clear answers. Vague or defensive answers tell you something too.</p>
+<p>If you don&#x27;t have anyone senior on your side to weigh these answers, that&#x27;s exactly the gap <a href="/services.html#cto">our CTO on demand service</a> is designed to fill. It gives you an experienced technical voice for big decisions without a full-time executive salary.</p>
+<h2>When not to build a custom stack at all</h2>
+<p>Sometimes the right tech stack is somebody else&#x27;s. If an existing SaaS product covers most of your needs, or a no-code tool can get a working version in front of users within weeks, building custom software may be the wrong call for now. Our guide to <a href="/blog/bubble-vs-webflow-vs-custom-code-when-no-code-actually-makes.html">Bubble vs Webflow vs custom code</a> explains where that line usually falls.</p>
+<p>Custom development makes sense when your workflows are genuinely different, when off-the-shelf tools are holding back growth, or when the software itself is your competitive advantage. In those cases, <a href="/services.html#custom">custom software</a> built on a sound, mainstream stack is an investment rather than a cost.</p>
+<h2>Write the decision down</h2>
+<p>Whatever you choose, record it in a one-page note: what you picked for each layer, why, which alternatives you considered, and what would make you revisit the decision. It takes an hour. It saves a lot of confusion when new developers join, investors ask, or you&#x27;re deciding whether to refactor or rebuild a few years from now.</p>
+<p>Choosing a tech stack doesn&#x27;t have to be a leap of faith. If you start from the problem, put maintainability and hiring ahead of fashion, and keep things simple until you have a reason not to, you&#x27;ll end up with a foundation that supports the business instead of holding it back.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

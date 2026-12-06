@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The complete guide to software testing for business owners | Ramlatech Blog</title>
+<meta name="description" content="A plain-English guide to software testing for business owners: the main test types, how much to invest, who should test and what to ask your dev team." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/software-testing-guide-for-business-owners.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/software-testing-guide-for-business-owners.html" />
+<meta property="og:title" content="The complete guide to software testing for business owners" />
+<meta property="og:description" content="A plain-English guide to software testing for business owners: the main test types, how much to invest, who should test and what to ask your dev team." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-03-30T06:00:00Z" />
+<meta property="article:section" content="Development" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="The complete guide to software testing for business owners" />
+<meta name="twitter:description" content="A plain-English guide to software testing for business owners: the main test types, how much to invest, who should test and what to ask your dev team." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "The complete guide to software testing for business owners",
+      "description": "A plain-English guide to software testing for business owners: the main test types, how much to invest, who should test and what to ask your dev team.",
+      "datePublished": "2026-03-30T06:00:00Z",
+      "url": "https://ramlatech.com/blog/software-testing-guide-for-business-owners.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/software-testing-guide-for-business-owners.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1617,
+      "articleSection": "Development",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Development",
+          "item": "https://ramlatech.com/blog/category/development.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "The complete guide to software testing for business owners",
+          "item": "https://ramlatech.com/blog/software-testing-guide-for-business-owners.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/development.html">Development</a></div>
+    <div class="post-cat teal">Development</div>
+    <h1>The complete guide to software testing for business owners</h1>
+    <div class="meta">Ramlatech Team · Mar 30, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Most business owners only think about software testing after something breaks. A customer can&#x27;t check out, invoices go out with the wrong totals, or the new app crashes during a demo for an investor. By then, the bug costs money, time and trust.</p>
+<p>You don&#x27;t need to write tests yourself. But you do need to know what good testing looks like. That way you can budget for it, ask your team the right questions, and tell the difference between a team that does real quality work and one that hopes for the best.</p>
+<p>This guide covers the essentials in plain English.</p>
+<h2>What software testing actually is</h2>
+<p>Testing is any organised way of checking that software does what it should, and doesn&#x27;t do what it shouldn&#x27;t. That covers a developer&#x27;s automated check that a discount is calculated correctly. It also covers you clicking through a new feature before it goes live.</p>
+<p>Testing doesn&#x27;t prove software is perfect. It lowers the risk that a problem reaches your customers. The question is never &quot;should we test?&quot; It&#x27;s &quot;how much risk are we willing to accept, and where?&quot;</p>
+<p>A useful rule of thumb: the later a bug is found, the more it costs to fix. A problem caught while a developer is writing the code takes minutes. The same problem found by a customer after launch can mean support tickets, refunds, an emergency fix, and sometimes damage to your reputation.</p>
+<h2>The main types of testing, in plain English</h2>
+<p>Your team will use a lot of jargon. Here&#x27;s what the common terms mean.</p>
+<h3>Unit tests</h3>
+<p>Small automated checks on individual pieces of code, such as &quot;does this function calculate VAT correctly?&quot; Developers write them as they build. They&#x27;re fast and cheap, and they&#x27;re your first line of defence.</p>
+<h3>Integration tests</h3>
+<p>These check that different parts of the system work together. For example, does your app talk correctly to your payment provider or your CRM? If your product depends on outside services, these matter a lot. Our <a href="/blog/what-is-an-api-integration-and-why-does-your-business-need-o.html">introduction to API integrations</a> explains why those connections are often where things break.</p>
+<h3>End-to-end tests</h3>
+<p>Automated scripts that act like a real user: open the app, log in, add an item to the basket, pay. They&#x27;re slower and need more upkeep, but they catch problems that unit tests miss.</p>
+<h3>Regression tests</h3>
+<p>These re-check existing features after every change, so that fixing one thing doesn&#x27;t quietly break another. Automated regression testing is one of the best investments a growing product can make.</p>
+<h3>Manual and exploratory testing</h3>
+<p>A person, ideally a dedicated QA specialist, uses the software the way a curious or careless customer might. Humans are good at spotting confusing screens, odd edge cases and &quot;that doesn&#x27;t feel right&quot; moments that scripts can&#x27;t catch.</p>
+<h3>User acceptance testing (UAT)</h3>
+<p>You or your team confirm that the feature actually solves the business problem it was built for. This is the one stage that has to involve the business side.</p>
+<h3>Performance and load testing</h3>
+<p>Can the system cope with 10 users? 1,000? A spike during a sale? This matters most before big launches or marketing pushes.</p>
+<h3>Security testing</h3>
+<p>Checks for weaknesses attackers could exploit, from basic vulnerability scans to full penetration tests. If you handle payments, personal data or health information, this isn&#x27;t optional. Our <a href="/services.html#security">cybersecurity service</a> often starts here.</p>
+<table>
+<thead>
+<tr>
+<th>Test type</th>
+<th>What it catches</th>
+<th>Who usually does it</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unit</td>
+<td>Logic errors in small pieces of code</td>
+<td>Developers</td>
+<td>Continuously</td>
+</tr>
+<tr>
+<td>Integration</td>
+<td>Broken connections between systems</td>
+<td>Developers / QA</td>
+<td>Every feature</td>
+</tr>
+<tr>
+<td>End-to-end</td>
+<td>Broken user journeys</td>
+<td>QA (automated)</td>
+<td>Before each release</td>
+</tr>
+<tr>
+<td>Regression</td>
+<td>Old features broken by new changes</td>
+<td>Automated suite</td>
+<td>Every change</td>
+</tr>
+<tr>
+<td>Exploratory</td>
+<td>Usability issues, odd edge cases</td>
+<td>QA specialist</td>
+<td>Each sprint</td>
+</tr>
+<tr>
+<td>UAT</td>
+<td>&quot;Works, but not what we needed&quot;</td>
+<td>Business owner / team</td>
+<td>Before release</td>
+</tr>
+<tr>
+<td>Performance</td>
+<td>Slowdowns and crashes under load</td>
+<td>Specialist / DevOps</td>
+<td>Before major launches</td>
+</tr>
+<tr>
+<td>Security</td>
+<td>Vulnerabilities and data exposure</td>
+<td>Security specialist</td>
+<td>Regularly and before launch</td>
+</tr>
+</tbody>
+</table>
+<p>If that feels like a lot, it is. Not every project needs every type at full depth. Not sure where to start? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you think it through.</p>
+<h2>Automated vs manual testing: getting the balance right</h2>
+<p>Automated tests cost more to write at first, but they pay off every time they run, which can be dozens of times a day. Manual testing costs less to start but has to be repeated by a person for every release.</p>
+<p>A sensible split for most products:</p>
+<ul>
+<li><strong>Automate</strong> anything that&#x27;s repeated often and critical to the business: logins, payments, core calculations, key user journeys.</li>
+<li><strong>Test manually</strong> anything that&#x27;s new, visual, changing fast or about judgement: new features, design changes, the onboarding experience.</li>
+<li><strong>Don&#x27;t over-automate</strong> an early MVP whose features may be gone next month. When you&#x27;re <a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">building an MVP</a>, keep automation focused on the few flows that must never break.</li>
+</ul>
+<h2>How much should you invest in testing?</h2>
+<p>There&#x27;s no universal number. As a rough guide, many teams spend somewhere in the range of 15–30% of total development effort on testing and QA. Treat that as a rule of thumb, not a benchmark. Spend more when the cost of failure is high:</p>
+<ul>
+<li><strong>Higher investment:</strong> fintech, healthcare, anything that moves money, regulated industries, products with large user bases.</li>
+<li><strong>Moderate investment:</strong> B2B SaaS, customer portals, e-commerce.</li>
+<li><strong>Lighter investment:</strong> internal tools with a few forgiving users, early prototypes, marketing sites.</li>
+</ul>
+<p>Skipping testing to save money rarely saves anything. The cost shows up later as rework, emergency fixes and slower development. It&#x27;s one of the classic <a href="/blog/hidden-costs-in-software-projects-nobody-warns-you-about.html">hidden costs in software projects</a>. Poorly tested code also builds up fast into <a href="/blog/what-is-technical-debt-and-how-to-stop-it-from-sinking-your.html">technical debt</a>.</p>
+<h2>Who should do the testing?</h2>
+<p>Quality is a shared job, but each group plays a different part:</p>
+<ol>
+<li><strong>Developers</strong> write unit and integration tests as part of their normal work. Treat this as non-negotiable.</li>
+<li><strong>QA specialists</strong> design test plans, run exploratory testing and build automated end-to-end suites. A developer testing their own work will always have blind spots.</li>
+<li><strong>You and your team</strong> run user acceptance testing, because only you know whether the feature solves the real business problem.</li>
+<li><strong>Real users</strong>, through beta programmes or staged rollouts, find what nobody else thought of.</li>
+</ol>
+<p>If your in-house team has no QA capacity, you can add a dedicated tester for a release cycle through <a href="/services.html#staff">staff augmentation</a> instead of making a full-time hire.</p>
+<h2>Questions to ask your development team or agency</h2>
+<p>You don&#x27;t need to understand the code to judge how seriously a team takes quality. Ask:</p>
+<ul>
+<li>What types of testing do you do as standard, and what costs extra?</li>
+<li>Do you write automated tests? Roughly what do they cover?</li>
+<li>Do tests run automatically before code is released?</li>
+<li>Do you have dedicated QA people, or do developers test their own work?</li>
+<li>How do you handle bugs found after launch, and who pays for fixing them?</li>
+<li>Do you have a separate staging environment where we can test before release?</li>
+<li>How do you test security and performance?</li>
+</ul>
+<p>Vague answers like &quot;we test everything thoroughly&quot; are a warning sign. Good teams describe a specific process. These questions belong in your <a href="/blog/how-to-do-due-diligence-before-hiring-a-software-vendor.html">vendor due diligence</a>, and the answers should be written into the contract, including a warranty period for defects.</p>
+<p>If nobody on your side can judge whether the answers hold up, an experienced technical advisor helps. This is exactly what <a href="/services.html#cto">our CTO on demand service</a> covers.</p>
+<h2>Your role in user acceptance testing</h2>
+<p>UAT is where business owners add the most value, and it&#x27;s often rushed. To do it well:</p>
+<ul>
+<li><strong>Write down what &quot;done&quot; means before development starts.</strong> For example: &quot;A customer can reorder a previous purchase in two clicks.&quot;</li>
+<li><strong>Test with realistic data</strong>, not &quot;test test 123&quot;. Use real product names, long addresses and messy edge cases.</li>
+<li><strong>Try to break it.</strong> Enter the wrong information, hit back halfway through, use your phone on a weak connection.</li>
+<li><strong>Report bugs clearly:</strong> what you did, what you expected, what happened instead, plus a screenshot.</li>
+<li><strong>Block time for it.</strong> UAT squeezed into the last afternoon before launch isn&#x27;t UAT.</li>
+</ul>
+<h2>Testing after launch</h2>
+<p>Testing doesn&#x27;t stop at go-live. Modern teams run automated tests every time code changes, as part of a pipeline that builds, tests and deploys the software. That&#x27;s a big part of <a href="/blog/what-is-devops-and-why-it-matters-for-your-software-project.html">what DevOps means in practice</a>.</p>
+<p>After launch, you also want:</p>
+<ul>
+<li><strong>Monitoring and error tracking</strong>, so you hear about crashes before customers complain.</li>
+<li><strong>A regression suite that grows</strong> with every bug fixed, so the same bug never comes back.</li>
+<li><strong>Regular security checks</strong>, because new vulnerabilities appear in libraries you already use.</li>
+</ul>
+<p>Plan for this ongoing work when you <a href="/blog/how-much-to-budget-for-software-maintenance.html">budget for software maintenance</a>.</p>
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li><strong>Treating testing as a phase at the end</strong> instead of something that happens throughout.</li>
+<li><strong>Cutting QA first when deadlines slip.</strong> It feels like a saving and usually turns into a delay.</li>
+<li><strong>Letting developers be the only testers.</strong></li>
+<li><strong>Skipping a staging environment</strong> and testing directly on the live system.</li>
+<li><strong>Not defining acceptance criteria</strong>, then arguing about whether something is &quot;finished&quot;.</li>
+</ul>
+<h2>A simple testing plan you can use</h2>
+<p>Need help weighing how much of this your project needs? <a href="/contact.html#book">Let&#x27;s talk</a>. Otherwise, here&#x27;s a minimal plan that works for most growing businesses:</p>
+<ol>
+<li>Agree on acceptance criteria for each feature before it&#x27;s built.</li>
+<li>Require automated unit tests and automated checks for your most critical user journeys.</li>
+<li>Have someone other than the developer test every release.</li>
+<li>Run UAT yourself on a staging environment before anything goes live.</li>
+<li>Test performance and security before major launches, and review security at least yearly.</li>
+<li>Track bugs after launch, and turn each one into a new automated test.</li>
+</ol>
+<p>Testing isn&#x27;t glamorous, but it&#x27;s what lets you ship changes with confidence rather than crossed fingers. The teams that move fastest over the long run are usually the ones that test well.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

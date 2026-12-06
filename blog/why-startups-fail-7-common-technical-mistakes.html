@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Why startups fail: the 7 most common technical mistakes | Ramlatech Blog</title>
+<meta name="description" content="Seven technical mistakes that sink startups, from overbuilding the MVP to nobody owning the code, plus warning signs and cheap fixes for non-technical founders." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html" />
+<meta property="og:title" content="Why startups fail: the 7 most common technical mistakes" />
+<meta property="og:description" content="Seven technical mistakes that sink startups, from overbuilding the MVP to nobody owning the code, plus warning signs and cheap fixes for non-technical founders." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-01-26T06:00:00Z" />
+<meta property="article:section" content="Startups" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="Why startups fail: the 7 most common technical mistakes" />
+<meta name="twitter:description" content="Seven technical mistakes that sink startups, from overbuilding the MVP to nobody owning the code, plus warning signs and cheap fixes for non-technical founders." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Why startups fail: the 7 most common technical mistakes",
+      "description": "Seven technical mistakes that sink startups, from overbuilding the MVP to nobody owning the code, plus warning signs and cheap fixes for non-technical founders.",
+      "datePublished": "2026-01-26T06:00:00Z",
+      "url": "https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1533,
+      "articleSection": "Startups",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Startups",
+          "item": "https://ramlatech.com/blog/category/startups.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Why startups fail: the 7 most common technical mistakes",
+          "item": "https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/startups.html">Startups</a></div>
+    <div class="post-cat teal">Startups</div>
+    <h1>Why startups fail: the 7 most common technical mistakes</h1>
+    <div class="meta">Ramlatech Team · Jan 26, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Ask founders why their startup failed and they rarely say &quot;the code.&quot; They say they ran out of money, couldn&#x27;t find customers, or a competitor moved faster.</p>
+<p>Look closer, though, and you often find a technical decision from the second or third month behind it. Maybe it was six months spent building the wrong thing. Maybe a rewrite ate the last of the runway, or a data breach destroyed trust just as traction was starting. Technology is seldom the root cause, but it is very good at making a business problem worse.</p>
+<p>The good news is that these mistakes are predictable. You don&#x27;t need to be an engineer to avoid them. You need to know what to look for and which questions to ask.</p>
+<h2>1. Building before you know anyone wants it</h2>
+<p>The most expensive code is code for a feature nobody uses. Building feels like progress, so founders with a budget and a developer tend to start building straight away.</p>
+<p><strong>Warning signs:</strong>
+- The roadmap has dozens of &quot;must-have&quot; features before launch
+- The launch date keeps slipping
+- You have no paying users, pre-orders or letters of intent, just positive feedback from friends</p>
+<p><strong>The fix:</strong> Treat code as the last step of validation, not the first. Landing pages, manual prototypes, concierge versions and customer interviews are all cheap ways to find out if the problem is real. Our guide on <a href="/blog/how-to-validate-your-startup-idea-before-writing-code.html">how to validate your startup idea before writing code</a> walks through the options.</p>
+<p>A useful rule of thumb: if you can&#x27;t describe the one job your first version does in a single sentence, it&#x27;s too big.</p>
+<h2>2. Picking a tech stack for the wrong reasons</h2>
+<p>Founders often choose technology for poor reasons:</p>
+<ul>
+<li>It&#x27;s trending on social media</li>
+<li>It&#x27;s what the first freelancer they hired happens to know</li>
+<li>A famous tech company uses it, at a scale you won&#x27;t reach for years</li>
+</ul>
+<p>Better reasons are less exciting. Can you hire people for it in your market? Is the ecosystem mature, with libraries and documentation? Does it suit your type of product? Does your team already know it well?</p>
+<p>If you plan to hire in the Levant or the GCC, for example, pick a stack with a deep local talent pool. Hiring will be faster and cheaper. Most mainstream stacks can take you a very long way. The real danger is choosing something niche that only one person on earth wants to maintain for you. For a fuller framework, see <a href="/blog/how-to-choose-the-right-tech-stack-for-your-next-project.html">how to choose the right tech stack for your next project</a>.</p>
+<h2>3. Engineering for a million users before you have a hundred</h2>
+<p>Some technical teams build for the startup they hope to become: microservices, container orchestration, multi-region infrastructure, all from day one. It looks impressive in a pitch deck. In practice it costs more, slows every change and needs specialists you can&#x27;t yet afford.</p>
+<p>The opposite mistake also happens: no structure at all, with everything bolted together until nobody understands how it works.</p>
+<p><strong>The sensible middle:</strong> a simple, well-organised application on managed cloud services, with clear boundaries between its parts so you can split them out later if you need to. Scaling problems are a good problem to have. They usually mean customers are showing up, and by then you&#x27;ll have the revenue and the data to solve them properly.</p>
+<h2>4. Treating technical debt as free money</h2>
+<p>Every startup takes shortcuts, and that&#x27;s fine. Shipping a rough version to learn faster is often the right call. The trouble starts when shortcuts pile up without anyone tracking them or planning to pay them back.</p>
+<p><strong>Warning signs:</strong>
+- Every new feature takes longer than the last one
+- Fixed bugs keep coming back
+- Developers avoid certain parts of the code, or warn you that &quot;touching that might break things&quot;</p>
+<p><strong>The fix:</strong> Keep a written list of known shortcuts. As a rough rule of thumb, many teams set aside around 10–20% of each development cycle for paying debt down. Make debt a business conversation, not just an engineering one: &quot;If we skip this now, the next three features will cost more.&quot; We go deeper in <a href="/blog/what-is-technical-debt-and-how-to-stop-it-from-sinking-your.html">what technical debt is and how to stop it from sinking your project</a>.</p>
+<h2>5. Skipping testing and release basics</h2>
+<p>&quot;We&#x27;ll click through it ourselves before launch&quot; is not a testing strategy. Without basic safeguards, every release is a gamble, and the bugs that get through are usually in the places that matter most, like signup and payments.</p>
+<p>You don&#x27;t need a big QA department. You need a minimum set of habits:</p>
+<ul>
+<li><strong>Automated tests on critical paths:</strong> signup, login, payment and your product&#x27;s core action</li>
+<li><strong>A staging environment</strong> that mirrors production, so changes are tried somewhere safe first</li>
+<li><strong>Simple, repeatable deployments</strong> rather than someone copying files by hand at midnight</li>
+<li><strong>Backups you have actually restored</strong> at least once. An untested backup is only a hope.</li>
+<li><strong>Error monitoring</strong>, so you hear about problems before your customers tell you</li>
+</ul>
+<p><a href="/blog/the-complete-guide-to-software-testing-for-business-owners.html">The complete guide to software testing for business owners</a> explains what to ask your team for, in plain language.</p>
+<p>Not sure where to start? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you work out which of these basics matter most for your product right now.</p>
+<h2>6. Leaving security for &quot;after we get traction&quot;</h2>
+<p>Even a small startup holds real data: customer emails, passwords, payment details, sometimes health or financial information. A single breach can wipe out the trust you&#x27;ve spent months building. Depending on your market and your customers, it can also bring regulatory trouble.</p>
+<p>Most early-stage security comes down to discipline, not budget:</p>
+<ul>
+<li>Two-factor authentication on every admin, cloud and code-hosting account</li>
+<li>No passwords or API keys written into the code</li>
+<li>Give people only the access they need, and remove it when they leave</li>
+<li>Keep libraries and frameworks updated</li>
+<li>Encrypt sensitive data, both stored and in transit</li>
+<li>Don&#x27;t build your own login or payment handling when proven services already exist</li>
+</ul>
+<p>Our article on <a href="/blog/cybersecurity-basics-every-small-business-needs-to-know.html">cybersecurity basics every small business needs to know</a> is a good starting checklist. If you handle sensitive data or sell to enterprises that will ask hard security questions, it&#x27;s worth getting a <a href="/services.html#security">professional security review</a> before you go looking for those deals.</p>
+<h2>7. Nobody actually owns the technology</h2>
+<p>This is the mistake that hurts non-technical founders most, and the easiest to prevent.</p>
+<p>It usually plays out like this. A freelancer or agency builds the product. The code sits in their personal repository. The cloud account runs on their credit card, and the app store listing is under their name. Nothing is written down. Then the relationship ends, through a dispute, a missed payment or just someone moving on, and the founder finds they don&#x27;t control their own product.</p>
+<p>There&#x27;s a second, quieter version: nobody is making technical decisions with the business in mind. Developers build what they&#x27;re asked to build, and nobody asks whether it&#x27;s the right thing.</p>
+<p><strong>The fix:</strong>
+- From day one, the company (not an individual) owns the code repositories, domains, cloud accounts and app store accounts
+- Contracts clearly assign intellectual property to your company. See <a href="/blog/what-every-founder-should-know-about-intellectual-property-i.html">what every founder should know about intellectual property in software</a>, and get proper legal advice for your jurisdiction.
+- Insist on basic documentation: how to run the system, deploy it and recover it
+- Have someone senior review the big technical decisions. That could be a technical co-founder, an early CTO hire or a fractional technical leader.</p>
+<p>For many early-stage companies, a full-time CTO is too much too soon, but having no technical leadership at all is risky. This is exactly the gap <a href="/services.html#cto">our CTO on demand service</a> is designed to fill.</p>
+<h2>A quick self-check</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Early warning sign</th>
+<th>Cheapest fix today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Building before validating</td>
+<td>Long feature list, no paying users</td>
+<td>Pause and run validation tests</td>
+</tr>
+<tr>
+<td>Wrong tech stack</td>
+<td>Hard to hire, one person understands it</td>
+<td>Get a second opinion before going further</td>
+</tr>
+<tr>
+<td>Over-engineering</td>
+<td>High cloud bills, slow simple changes</td>
+<td>Simplify to managed services</td>
+</tr>
+<tr>
+<td>Untracked technical debt</td>
+<td>Every feature takes longer</td>
+<td>Start a debt list and budget for it</td>
+</tr>
+<tr>
+<td>No testing or release process</td>
+<td>Releases break things</td>
+<td>Test critical paths, add monitoring</td>
+</tr>
+<tr>
+<td>Security later</td>
+<td>Shared passwords, no 2FA</td>
+<td>Turn on 2FA and lock down access this week</td>
+</tr>
+<tr>
+<td>No ownership</td>
+<td>Accounts in someone else&#x27;s name</td>
+<td>Move all accounts to the company</td>
+</tr>
+</tbody>
+</table>
+<h2>If you recognise several of these, start here</h2>
+<p>Don&#x27;t try to fix everything at once. A practical order:</p>
+<ol>
+<li><strong>Ownership first.</strong> Moving accounts and sorting out IP is cheap, quick and protects everything else.</li>
+<li><strong>Security basics next.</strong> Most of it costs nothing beyond an afternoon of setup.</li>
+<li><strong>Revisit validation.</strong> Make sure what you&#x27;re building next is what customers actually want.</li>
+<li><strong>Then testing and debt.</strong> These pay off steadily over months, not overnight.</li>
+<li><strong>Stack and architecture last.</strong> Change these only when there&#x27;s a clear, measured reason. Rewrites are expensive and rarely as quick as promised.</li>
+</ol>
+<p>Need help deciding what to fix first? <a href="/contact.html#book">Let&#x27;s talk</a>.</p>
+<p>None of this requires you to learn to code. It requires asking your team the right questions early and often, and making sure the answers are written down somewhere you control. Startups that get these basics right still face plenty of risk, but they won&#x27;t be undone by mistakes they could have avoided.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

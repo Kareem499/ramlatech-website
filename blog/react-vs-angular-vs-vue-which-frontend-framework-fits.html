@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>React vs Angular vs Vue: which frontend framework fits your project | Ramlatech Blog</title>
+<meta name="description" content="React, Angular or Vue? A plain-English comparison of hiring, structure, upgrades and mobile plans to help you pick the right frontend framework in 2026." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html" />
+<meta property="og:title" content="React vs Angular vs Vue: which frontend framework fits your project" />
+<meta property="og:description" content="React, Angular or Vue? A plain-English comparison of hiring, structure, upgrades and mobile plans to help you pick the right frontend framework in 2026." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-02-02T06:00:00Z" />
+<meta property="article:section" content="Comparisons" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="React vs Angular vs Vue: which frontend framework fits your project" />
+<meta name="twitter:description" content="React, Angular or Vue? A plain-English comparison of hiring, structure, upgrades and mobile plans to help you pick the right frontend framework in 2026." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "React vs Angular vs Vue: which frontend framework fits your project",
+      "description": "React, Angular or Vue? A plain-English comparison of hiring, structure, upgrades and mobile plans to help you pick the right frontend framework in 2026.",
+      "datePublished": "2026-02-02T06:00:00Z",
+      "url": "https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1518,
+      "articleSection": "Comparisons",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Comparisons",
+          "item": "https://ramlatech.com/blog/category/comparisons.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "React vs Angular vs Vue: which frontend framework fits your project",
+          "item": "https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/comparisons.html">Comparisons</a></div>
+    <div class="post-cat gold">Comparisons</div>
+    <h1>React vs Angular vs Vue: which frontend framework fits your project</h1>
+    <div class="meta">Ramlatech Team · Feb 2, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Sooner or later, every web project hits the same question: React, Angular or Vue? For a founder or product leader, the useful version is simpler: which one will cost us the least friction over the next three to five years?</p>
+<p>The honest starting point is that all three are mature, open-source and able to power serious products. Picking the &quot;wrong&quot; one rarely sinks a company, but a poor fit quietly adds cost through slower hiring, harder onboarding and painful upgrades.</p>
+<p><em>Versions, release policies and features below are current as of February 2026. They change regularly, so check the linked official pages before you commit.</em></p>
+<h2>The short answer</h2>
+<ul>
+<li><strong>React</strong> if hiring flexibility and a huge ecosystem matter most, or if you may want a mobile app built with similar skills later.</li>
+<li><strong>Angular</strong> if you are building a large, long-lived application with several teams, and consistency matters more than freedom.</li>
+<li><strong>Vue</strong> if you have a small or mid-sized team that wants a gentle learning curve and fast delivery, or you are adding interactivity to an existing site.</li>
+<li><strong>Whatever your team already knows well</strong> beats all three of the above in most cases.</li>
+</ul>
+<h2>What each one actually is</h2>
+<h3>React: a flexible library with a huge ecosystem</h3>
+<p>React is a library for building user interfaces, not a complete framework. It handles components and rendering. Routing, data fetching and forms usually come from other libraries or from a framework built on top of React, such as Next.js.</p>
+<p>As of February 2026, React 19 is the current major version. <a href="https://react.dev/versions" target="_blank" rel="noopener noreferrer">React&#x27;s official versions page</a> lists React 19.2.0 as released in October 2025.</p>
+<p>That flexibility is both the appeal and the cost: two React codebases can look completely different, so quality depends heavily on early architectural choices.</p>
+<p>React also has a mobile story. <a href="https://reactnative.dev/" target="_blank" rel="noopener noreferrer">React Native</a> lets teams build native apps for Android, iOS and more using React, and recommends starting new apps with a framework such as Expo. You will not share all your web code, but skills and some logic carry over. If mobile is on your roadmap, read our guide on <a href="/blog/ios-vs-android-should-you-build-for-both-or-choose-one-first.html">whether to build for iOS, Android or both</a>.</p>
+<h3>Angular: the structured, all-in-one framework</h3>
+<p>Angular is an opinionated, batteries-included framework written around TypeScript. There is an official way to do most things, so Angular codebases look similar from one company to the next. That helps large organisations move developers between teams.</p>
+<p><a href="https://angular.dev/events/v21" target="_blank" rel="noopener noreferrer">Angular v21 was released in November 2025</a>. It introduced a first look at Signal Forms, a new signal-based approach to forms, plus tooling for AI-assisted development workflows.</p>
+<p>Angular is also disciplined about releases. The team publishes its schedule, support windows and deprecation rules on its <a href="https://angular.dev/reference/releases" target="_blank" rel="noopener noreferrer">official versioning and releases page</a>. According to <a href="https://www.thefrontendcompany.com/posts/angular-end-of-life" target="_blank" rel="noopener noreferrer">this summary of Angular&#x27;s support policy</a>, versions up to and including v21 followed a six-month major release cycle, with 18 months of support for each version: six months active, then 12 months of long-term support. In practice, plan for regular, predictable upgrade work.</p>
+<h3>Vue: the approachable middle ground</h3>
+<p>Vue is lighter than Angular and more guided than React. Its single-file components keep HTML-like templates, logic and styles together, which tends to feel familiar to developers with a traditional web background. You can also adopt Vue a piece at a time, so it works well for adding rich interactivity to an existing site.</p>
+<p>Vue 3 is the current generation. The <a href="https://blog.vuejs.org/posts/vue-3-5" target="_blank" rel="noopener noreferrer">Vue 3.5 announcement</a> describes a reworked reactivity system that cut memory usage by 56%, with no breaking changes.</p>
+<p>Vue&#x27;s history carries a lesson for every framework. According to the <a href="https://vuejs.org/about/faq" target="_blank" rel="noopener noreferrer">official Vue FAQ</a>, Vue 2 reached end of life on December 31, 2023. Teams that could not migrate in time were pointed to paid extended support from third parties, as the <a href="https://v2.vuejs.org/lts/" target="_blank" rel="noopener noreferrer">Vue 2 LTS page</a> explains. Moving between major versions is real work; our guide to <a href="/blog/how-to-migrate-a-legacy-system-without-breaking-your-busines.html">migrating a legacy system without breaking your business</a> covers how to approach it if you are stuck on an old version.</p>
+<h2>Side-by-side comparison</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>React</th>
+<th>Angular</th>
+<th>Vue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>UI library, usually paired with a framework like Next.js</td>
+<td>Full, opinionated framework</td>
+<td>Progressive framework, between the two</td>
+</tr>
+<tr>
+<td>Learning curve</td>
+<td>Moderate; the core is small but there are many choices around it</td>
+<td>Steepest; more concepts to learn up front</td>
+<td>Gentlest for most developers</td>
+</tr>
+<tr>
+<td>Structure</td>
+<td>You define it</td>
+<td>Built in and consistent</td>
+<td>Guided but flexible</td>
+</tr>
+<tr>
+<td>Mobile path</td>
+<td>React Native</td>
+<td>Hybrid or separate native apps</td>
+<td>Hybrid or separate native apps</td>
+</tr>
+<tr>
+<td>Release rhythm</td>
+<td>Major versions are infrequent</td>
+<td>Published schedule and support windows</td>
+<td>Major versions are infrequent; Vue 2 reached end of life in 2023</td>
+</tr>
+<tr>
+<td>Best fit</td>
+<td>Startups, product companies, broad hiring</td>
+<td>Enterprise, regulated, multi-team apps</td>
+<td>Small to mid-sized teams, gradual adoption</td>
+</tr>
+<tr>
+<td>Watch out for</td>
+<td>Inconsistent architecture across projects</td>
+<td>Heavier setup for small projects</td>
+<td>Smaller talent pool in some markets</td>
+</tr>
+</tbody>
+</table>
+<h2>What actually matters for a business decision</h2>
+<p>For most business applications, all three are fast enough; real-world speed depends far more on how the app is built. Focus on these questions instead.</p>
+<h3>1. Can you hire for it where you operate?</h3>
+<p>As a rough rule of thumb, React developers are the easiest to find in most markets, Angular skills cluster in enterprise and corporate IT teams, and Vue communities are active but smaller in some regions. Interest is broad: the <a href="https://survey.stackoverflow.co/2025/technology" target="_blank" rel="noopener noreferrer">2025 Stack Overflow Developer Survey</a> notes that Node.js users say they want to work with React, Next.js and Vue.js. Still, spend twenty minutes searching job boards in your own hiring region.</p>
+<h3>2. How big and how long-lived is the product?</h3>
+<p>A three-month MVP and a ten-year internal platform need different things. Angular&#x27;s structure pays off when many developers share a codebase for years. For an early product still searching for product-market fit, React or Vue usually lets a small team move faster.</p>
+<h3>3. Do you want structure or freedom?</h3>
+<p>Freedom works well when a strong senior engineer sets conventions. Without one, it can produce an inconsistent codebase that is expensive to change. If you lack that leadership in-house, choose the more structured option or bring in someone to set the foundations. This is exactly what <a href="/services.html#cto">our CTO on demand service</a> covers.</p>
+<h3>4. What will upgrades cost?</h3>
+<p>Every framework releases new major versions, and every upgrade takes developer time. Angular makes this predictable through its published schedule. React and Vue change major versions less often, but each jump can be bigger. Either way, include upgrade work in your <a href="/blog/how-much-should-you-budget-for-ongoing-software-maintenance.html">ongoing maintenance budget</a> rather than treating it as a surprise.</p>
+<h3>5. Is mobile on the roadmap?</h3>
+<p>If you want one team to cover web and native mobile apps, React plus React Native is the most direct route of the three. If mobile is uncertain or far off, do not let it drive today&#x27;s decision.</p>
+<h3>6. What does your team already know?</h3>
+<p>This often settles it. A team that is excellent in Vue will ship a better product in Vue than in a framework they are learning on your budget. Framework choice is one part of a bigger picture, which we cover in <a href="/blog/how-to-choose-the-right-tech-stack-for-your-next-project.html">how to choose the right tech stack for your next project</a>.</p>
+<p>Need help weighing these options for your specific product? <a href="/contact.html#book">Let&#x27;s talk</a>.</p>
+<h2>When each option is the better choice</h2>
+<p><strong>Choose React when</strong> you need to hire quickly, expect to use many third-party libraries, or plan a mobile app with shared skills. It is also a sensible default when nothing else tips the balance.</p>
+<p><strong>Choose Angular when</strong> you are building a large, long-lived business application, such as an enterprise portal or a system in a regulated sector, with multiple teams. It also makes sense if your organisation already runs Angular apps.</p>
+<p><strong>Choose Vue when</strong> your team is small, you value readable code and fast onboarding, or you want to modernise an existing server-rendered website gradually rather than rebuild it.</p>
+<h2>When this decision matters less than you think</h2>
+<ul>
+<li><strong>Marketing websites</strong> often do not need any of these frameworks. A good CMS or site builder is often cheaper and easier to update.</li>
+<li><strong>An app that already works</strong> is rarely worth rewriting just to switch frameworks. Before you do, read <a href="/blog/when-to-rebuild-software-from-scratch-vs-when-to-refactor.html">when to rebuild from scratch vs when to refactor</a>.</li>
+<li><strong>Recommendations that come with no trade-offs</strong> deserve a follow-up question. We are a software agency ourselves, and any partner, including us, should be able to explain why a framework suits your product rather than just what their team prefers.</li>
+</ul>
+<h2>A practical next step</h2>
+<p>Before your next technical conversation, write down four things: your expected team size in two years, whether mobile apps are on the roadmap, how long you expect the product to live, and what your current developers know best. Bring that list to whoever is building your <a href="/services.html#web">web application</a>. Those answers will narrow the choice faster than any benchmark or online debate.</p>
+<h2>Sources</h2>
+<p><em>Researched in February 2026. Prices and features change — check each provider&#x27;s site for current details.</em></p>
+<ul>
+<li><a href="https://react.dev/versions" target="_blank" rel="noopener noreferrer">React Versions</a></li>
+<li><a href="https://reactnative.dev/" target="_blank" rel="noopener noreferrer">React Native · Learn once, write anywhere</a></li>
+<li><a href="https://angular.dev/events/v21" target="_blank" rel="noopener noreferrer">Angular v21 Release • Angular</a></li>
+<li><a href="https://angular.dev/reference/releases" target="_blank" rel="noopener noreferrer">Versioning and releases • Angular</a></li>
+<li><a href="https://www.thefrontendcompany.com/posts/angular-end-of-life" target="_blank" rel="noopener noreferrer">Angular End of Life: Version Support Schedule - TFC</a></li>
+<li><a href="https://blog.vuejs.org/posts/vue-3-5" target="_blank" rel="noopener noreferrer">Announcing Vue 3.5</a></li>
+<li><a href="https://vuejs.org/about/faq" target="_blank" rel="noopener noreferrer">Frequently Asked Questions | Vue.js</a></li>
+<li><a href="https://v2.vuejs.org/lts/" target="_blank" rel="noopener noreferrer">Vue 2 LTS, EOL &amp; Extended Support</a></li>
+<li><a href="https://survey.stackoverflow.co/2025/technology" target="_blank" rel="noopener noreferrer">2025 Stack Overflow Developer Survey: Technology</a></li>
+</ul>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/stripe-vs-paypal-vs-custom-payment-integration.html">Stripe vs PayPal vs custom payment integration: what you actually need<span>Apr 16, 2026 · 7 min read</span></a><a href="/blog/protect-customer-data-without-a-security-team.html">How to protect customer data without a dedicated security team<span>Apr 13, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>
