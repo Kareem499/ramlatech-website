@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to plan a software project from scratch | Ramlatech Blog</title>
+<meta name="description" content="A practical guide for founders and managers on planning a software project from scratch: problem, scope, requirements, budget, team, risks and kickoff." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/how-to-plan-a-software-project-from-scratch.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/how-to-plan-a-software-project-from-scratch.html" />
+<meta property="og:title" content="How to plan a software project from scratch" />
+<meta property="og:description" content="A practical guide for founders and managers on planning a software project from scratch: problem, scope, requirements, budget, team, risks and kickoff." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-01-05T06:00:00Z" />
+<meta property="article:section" content="Strategy" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="How to plan a software project from scratch" />
+<meta name="twitter:description" content="A practical guide for founders and managers on planning a software project from scratch: problem, scope, requirements, budget, team, risks and kickoff." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to plan a software project from scratch",
+      "description": "A practical guide for founders and managers on planning a software project from scratch: problem, scope, requirements, budget, team, risks and kickoff.",
+      "datePublished": "2026-01-05T06:00:00Z",
+      "url": "https://ramlatech.com/blog/how-to-plan-a-software-project-from-scratch.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/how-to-plan-a-software-project-from-scratch.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1530,
+      "articleSection": "Strategy",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Strategy",
+          "item": "https://ramlatech.com/blog/category/strategy.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How to plan a software project from scratch",
+          "item": "https://ramlatech.com/blog/how-to-plan-a-software-project-from-scratch.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/strategy.html">Strategy</a></div>
+    <div class="post-cat olive">Strategy</div>
+    <h1>How to plan a software project from scratch</h1>
+    <div class="meta">Ramlatech Team · Jan 5, 2026 · 7 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Most software projects that go wrong don&#x27;t fail because of bad code. They fail earlier, in the weeks when nobody wrote down what problem they were solving, what &quot;done&quot; meant or how much they could really afford to spend.</p>
+<p>The good news is that planning doesn&#x27;t take a big process or a technical background. It takes a few clear decisions made in the right order. This guide walks through that order, from a rough idea to a plan you can give to a development team.</p>
+<h2>Step 1: Start with the problem, not the features</h2>
+<p>The most common mistake is opening with a feature list: &quot;We need a dashboard, a mobile app, notifications, a chatbot…&quot; Features are answers. You need the question first.</p>
+<p>Write one short paragraph that covers:</p>
+<ul>
+<li><strong>Who</strong> has the problem (customers, staff, partners)</li>
+<li><strong>What</strong> they struggle with today, in their own words</li>
+<li><strong>What it costs</strong> you: time, lost sales, errors, complaints</li>
+<li><strong>How they get by right now</strong> (spreadsheets, WhatsApp groups, a tool that no longer fits)</li>
+</ul>
+<p>If you&#x27;re building something new for the market, test the problem before you test a solution. Our guide on <a href="/blog/how-to-validate-your-startup-idea-before-writing-code.html">validating your startup idea before writing code</a> covers cheap ways to do this. For internal tools, talk to the people who do the work. Spend an afternoon watching them and you&#x27;ll learn more than you would from a month of meetings.</p>
+<h2>Step 2: Decide whether you should build at all</h2>
+<p>Planning a software project includes checking honestly whether you need one. Sometimes the right answer is an off-the-shelf tool, a no-code setup or a better process.</p>
+<p>Custom software is usually worth it when:</p>
+<ul>
+<li>Your workflow gives you a competitive edge and generic tools would flatten it</li>
+<li>You&#x27;re stitching together several tools by hand and it keeps breaking</li>
+<li>Licence costs are rising steeply as you grow</li>
+<li>You need integrations or data ownership that off-the-shelf products don&#x27;t offer</li>
+</ul>
+<p>If you recognise several of these, read <a href="/blog/5-signs-your-business-needs-custom-software.html">5 signs your business needs custom software</a>. If you don&#x27;t, try an existing product first. You can always build later, once you understand the problem much better.</p>
+<h2>Step 3: Define what success looks like</h2>
+<p>Before you discuss screens or technology, agree on how you&#x27;ll judge the project six to twelve months after launch. Pick two to four measurable outcomes, for example:</p>
+<ul>
+<li>Cut order processing time from a day to under an hour</li>
+<li>Get 500 active paying users in the first six months</li>
+<li>Halve the support tickets about invoices</li>
+<li>Replace three separate tools with one system</li>
+</ul>
+<p>These outcomes become your filter for every later decision. If a proposed feature doesn&#x27;t move one of them, it can wait. We go deeper on this in <a href="/blog/how-to-measure-the-success-of-a-software-project.html">how to measure the success of a software project</a>.</p>
+<h2>Step 4: Scope the smallest useful first version</h2>
+<p>Once the problem and goals are clear, list everything the software could do, then cut hard. Sort each item into one of three groups:</p>
+<table>
+<thead>
+<tr>
+<th>Bucket</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Must have</td>
+<td>The product doesn&#x27;t work without it</td>
+<td>Users can place an order</td>
+</tr>
+<tr>
+<td>Should have</td>
+<td>Important, but launch can happen without it</td>
+<td>Saved payment methods</td>
+</tr>
+<tr>
+<td>Later</td>
+<td>Nice ideas that need real usage data first</td>
+<td>Loyalty points, AI recommendations</td>
+</tr>
+</tbody>
+</table>
+<p>Your first release should include only the must-haves, plus the odd should-have that is cheap to add. That first release is your MVP, and getting its scope right is the biggest single lever on cost and time. If you&#x27;re raising money, <a href="/blog/how-to-scope-an-mvp-that-investors-take-seriously.html">scoping an MVP that investors take seriously</a> explains how to frame it.</p>
+<p>A useful test: could real users get real value from this version within roughly three to four months of work? If not, the scope is probably still too big.</p>
+<h2>Step 5: Turn the scope into clear requirements</h2>
+<p>A development team can&#x27;t estimate or build from &quot;a simple app like Uber, but for X.&quot; They need requirements that say what the system does, for whom and under what rules.</p>
+<p>You don&#x27;t need a 60-page specification. A good requirements document usually includes:</p>
+<ol>
+<li><strong>User roles.</strong> Who uses the system and what each role can do</li>
+<li><strong>User stories or key flows.</strong> &quot;As a customer, I want to reorder a previous purchase in two taps&quot;</li>
+<li><strong>Business rules.</strong> Pricing logic, approval steps, cancellation policies</li>
+<li><strong>Integrations.</strong> Payment providers, accounting software, CRMs, existing databases</li>
+<li><strong>Non-functional needs.</strong> Expected users, languages (Arabic and English, right-to-left support), data residency, uptime</li>
+<li><strong>Out of scope.</strong> What you are deliberately not building yet</li>
+</ol>
+<p>That last section saves more arguments than any other. Our guide on <a href="/blog/how-to-write-a-software-requirements-document-that-works.html">writing a software requirements document that works</a> includes a template you can adapt.</p>
+<p>Not sure where to start with requirements? <a href="/contact.html#book">Book a free call</a> and we&#x27;ll help you think it through.</p>
+<h2>Step 6: Build a budget you can actually live with</h2>
+<p>Cost conversations go badly when founders bring one number and vendors bring another, and nobody explains the gap. A sounder approach:</p>
+<ul>
+<li><strong>Set a range, not a figure.</strong> Decide the most you can spend on the first version without putting the business at risk.</li>
+<li><strong>Add contingency.</strong> As a rough rule of thumb, keep 15–25% on top of the estimate for things nobody saw coming.</li>
+<li><strong>Budget beyond launch.</strong> Hosting, third-party services, bug fixes and updates continue after go-live. A common rough guide is 15–20% of the original build cost per year for maintenance, though it varies a lot with complexity.</li>
+<li><strong>Count your own time.</strong> Someone on your side has to answer questions, review work and test. That time costs money too.</li>
+</ul>
+<p>Ask for estimates broken down by feature or phase, not one lump sum. That lets you trade scope against budget sensibly. For more on reading quotes, see <a href="/blog/how-to-estimate-software-development-costs-without-getting-b.html">how to estimate software development costs without getting burned</a>.</p>
+<h2>Step 7: Decide who builds it and who owns the decisions</h2>
+<p>Broadly, you have three routes, and each suits a different situation:</p>
+<ul>
+<li><strong>Freelancers</strong> suit small, well-defined pieces of work when you (or someone you trust) can manage technical decisions.</li>
+<li><strong>An agency</strong> suits projects that need several skills at once (design, frontend, backend, QA, DevOps) and a single accountable partner.</li>
+<li><strong>An in-house team</strong> makes sense when software is your core product and you&#x27;re ready to invest for the long term in hiring and management.</li>
+</ul>
+<p>The trade-offs are covered in detail in <a href="/blog/hiring-freelancers-vs-working-with-an-agency-the-real-trade.html">hiring freelancers vs working with an agency</a>.</p>
+<p>Whichever route you choose, someone on your side needs to own technical decisions: choosing the stack, reviewing architecture, keeping vendors honest. If that person doesn&#x27;t exist yet, a fractional technical leader can fill the gap for a few months. This is exactly what <a href="/services.html#cto">our CTO on demand service</a> covers.</p>
+<h2>Step 8: Plan for risks before they happen</h2>
+<p>Spend an hour listing what could go wrong and what you&#x27;d do about it. Typical risks include:</p>
+<ul>
+<li><strong>Key person dependency.</strong> One developer holds all the knowledge. Fix: documentation, shared code repositories, code reviews.</li>
+<li><strong>Integration surprises.</strong> A third-party system turns out to be harder to connect than expected. Fix: test the riskiest integration first.</li>
+<li><strong>Security and data protection.</strong> Customer data, payments and personal information need protecting from day one, not bolted on later.</li>
+<li><strong>Ownership.</strong> Make sure your contract gives you the code, accounts and credentials. Hosting, domains and app store accounts should be registered in your company&#x27;s name.</li>
+<li><strong>Scope creep.</strong> New ideas arrive weekly. Fix: a simple change process where every addition is weighed against time and budget.</li>
+</ul>
+<h2>Step 9: Agree on how the work will run</h2>
+<p>A plan is only useful if it shapes the daily work. Before development starts, agree on:</p>
+<ul>
+<li><strong>Delivery rhythm.</strong> Short cycles (usually one to two weeks) with something working to see at the end of each</li>
+<li><strong>Communication.</strong> A weekly check-in, one shared channel and a named decision-maker on your side</li>
+<li><strong>Testing and acceptance.</strong> Who tests, against which criteria and how bugs get reported</li>
+<li><strong>Launch plan.</strong> Pilot users, data migration, training and a rollback option if something breaks</li>
+</ul>
+<p>Then hold a proper kickoff to align everyone. <a href="/blog/how-to-run-a-successful-software-project-kickoff-meeting.html">How to run a successful software project kickoff meeting</a> has an agenda you can borrow.</p>
+<h2>Your one-page project plan</h2>
+<p>If you only produce one document, make it this:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Problem</td>
+<td>Who is struggling, with what, and what it costs us</td>
+</tr>
+<tr>
+<td>Goals</td>
+<td>Two to four measurable outcomes</td>
+</tr>
+<tr>
+<td>First version scope</td>
+<td>Must-haves only, plus what is out of scope</td>
+</tr>
+<tr>
+<td>Budget</td>
+<td>Range, contingency and first-year running costs</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>Who builds, who decides, who tests</td>
+</tr>
+<tr>
+<td>Timeline</td>
+<td>Phases with rough dates, not promises</td>
+</tr>
+<tr>
+<td>Risks</td>
+<td>Top five risks and how we&#x27;ll handle each</td>
+</tr>
+</tbody>
+</table>
+<p>A vendor who receives this page will give you a far more accurate estimate. Your own team will also know what they&#x27;re signing up for.</p>
+<p>Need help weighing build versus buy, or which team model fits? <a href="/contact.html#book">Let&#x27;s talk</a>.</p>
+<h2>When the plan meets reality</h2>
+<p>No plan survives the first month of development completely intact, and that&#x27;s fine. Its job isn&#x27;t to predict everything. It gives you a reference point for decisions. When a new feature request arrives, a deadline slips or the budget tightens, go back to the problem and goals and ask what matters most.</p>
+<p>Teams that plan well still hit surprises. The difference is that they can make trade-offs quickly and calmly, without getting pulled in every direction at once. That&#x27;s the real return on the few weeks you spend planning before any code gets written.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/in-house-development-vs-outsourcing-practical-guide.html">In-house development vs outsourcing: a practical guide<span>Jan 12, 2026 · 6 min read</span></a><a href="/blog/5-signs-your-business-needs-custom-software.html">5 signs your business needs custom software<span>Jan 8, 2026 · 7 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>
