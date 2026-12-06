@@ -54,12 +54,9 @@ jobs:
             echo "::notice::AI posts are paused: add the ANTHROPIC_API_KEY repository secret to start them."
             exit 0
           fi
-          # Hourly runs only publish scheduled posts; the AI is tried once a day (06:xx UTC)
-          # so a failed attempt retries tomorrow instead of every hour.
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%H)" != "06" ]; then
-            echo "AI posts are attempted at 06:00 UTC only."
-            exit 0
-          fi
+          # autopublish.py already checks whether a post is due (every 2 days),
+          # so we let it run on every scheduled trigger. GitHub Actions cron timing
+          # is unreliable, and gating on hour==06 caused the AI to never fire.
           if [ "$FORCE_AI" = "true" ]; then
             python scripts/blog/autopublish.py --force
           else
