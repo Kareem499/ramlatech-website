@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Securing your cloud infrastructure: a practical checklist | Ramlatech Blog</title>
+<meta name="description" content="A practical security checklist for cloud infrastructure. Covers identity, data, network, and monitoring essentials for startups and growing teams." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html" />
+<meta property="og:title" content="Securing your cloud infrastructure: a practical checklist" />
+<meta property="og:description" content="A practical security checklist for cloud infrastructure. Covers identity, data, network, and monitoring essentials for startups and growing teams." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-07-30T06:00:00Z" />
+<meta property="article:section" content="Security" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="Securing your cloud infrastructure: a practical checklist" />
+<meta name="twitter:description" content="A practical security checklist for cloud infrastructure. Covers identity, data, network, and monitoring essentials for startups and growing teams." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Securing your cloud infrastructure: a practical checklist",
+      "description": "A practical security checklist for cloud infrastructure. Covers identity, data, network, and monitoring essentials for startups and growing teams.",
+      "datePublished": "2026-07-30T06:00:00Z",
+      "url": "https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1106,
+      "articleSection": "Security",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Security",
+          "item": "https://ramlatech.com/blog/category/security.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Securing your cloud infrastructure: a practical checklist",
+          "item": "https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/security.html">Security</a></div>
+    <div class="post-cat navy">Security</div>
+    <h1>Securing your cloud infrastructure: a practical checklist</h1>
+    <div class="meta">Ramlatech Team · Jul 30, 2026 · 5 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Cloud infrastructure gives you speed and flexibility. It also gives you responsibility. If your data lives in the cloud, you need to know what you&#x27;re protecting, where it lives, and how you&#x27;ll stop the most common attacks.</p>
+<p>The good news: you don&#x27;t need a dedicated security team to do this well. You need a plan, some straightforward tools, and the discipline to stick to it.</p>
+<h2>Why cloud security feels different</h2>
+<p>When you run servers in your office, you can lock the door. With cloud infrastructure, security is shared: your cloud provider (AWS, Azure, DigitalOcean, whoever) secures the physical hardware and infrastructure, but you secure everything on top. Your data, your code, your secrets, your access controls—that&#x27;s yours.</p>
+<p>This is actually easier than it sounds, but only if you&#x27;re systematic about it. Most breaches don&#x27;t happen because of fancy zero-days. They happen because someone left the door unlocked: a default password, a secret committed to public code, an old admin account that&#x27;s no longer used but still active.</p>
+<p><a href="/services.html#security">Our cybersecurity service</a> helps teams handle this at scale, but you can get most of the way there by following a clear process.</p>
+<h2>Your practical security checklist</h2>
+<h3>1. Identity and access control</h3>
+<p>This is where most breaches start.</p>
+<p><strong>Who should have access?</strong>
+- Create individual accounts for each team member. Never share credentials.
+- Remove access immediately when someone leaves. This includes dev accounts, admin consoles, and cloud dashboard access.
+- Use different accounts for different roles. Your junior dev doesn&#x27;t need production database access.</p>
+<p><strong>How should they access it?</strong>
+- Require <a href="/blog/two-factor-authentication-blocks-most-attacks.html">two-factor authentication</a> on every critical account: cloud console, production databases, deployment tools.
+- Use SSH keys instead of passwords for server access. Keys are harder to guess and easier to revoke.
+- Rotate keys and passwords annually, or immediately if you suspect a leak.
+- Never commit secrets (API keys, database passwords, private keys) to your code repository. Use environment variables or a secrets manager instead.</p>
+<p><strong>What about contractors and partners?</strong>
+- Give them the minimum access they need, nothing more.
+- Use temporary credentials with expiration dates.
+- Review third-party access quarterly.</p>
+<h3>2. Network security</h3>
+<p>Your cloud resources shouldn&#x27;t be reachable from anywhere.</p>
+<p><strong>Firewalls and network isolation:</strong>
+- Use security groups (AWS) or firewall rules (others) to block traffic by default. Only open the ports you actually use.
+- If your database doesn&#x27;t need to be reachable from the internet, it shouldn&#x27;t be. Put it in a private subnet.
+- Use a VPN or bastion host if your team needs to access internal systems remotely.</p>
+<p><strong>Keep separate environments:</strong>
+- Never run production and staging on the same network segment if you can avoid it.
+- Don&#x27;t test security fixes in production. Test in staging first.</p>
+<h3>3. Data protection</h3>
+<p>Your customers&#x27; data is your liability.</p>
+<p><strong>Where does data live?</strong>
+- Encrypt data in transit (use HTTPS everywhere, not just the login page).
+- Encrypt data at rest. Most cloud providers offer this, often as a simple toggle.
+- Know which data is sensitive (customer info, payment details, health data) and handle it differently.
+- If you handle payment cards, you need to comply with PCI-DSS. This usually means using a payment processor like Stripe instead of handling cards yourself.</p>
+<p><strong>Backups and disaster recovery:</strong>
+- Automated backups should be non-negotiable. Test restoring from them annually.
+- Backups should be encrypted and stored separately from your production environment. If someone compromises your infrastructure, they shouldn&#x27;t be able to delete all your backups.
+- Document your recovery process. When you need it, you need it fast.</p>
+<p><strong>Data retention and deletion:</strong>
+- Don&#x27;t keep customer data longer than you need. Delete old backups.
+- Have a process for responding to data deletion requests (you&#x27;ll get them).</p>
+<h3>4. Infrastructure hardening</h3>
+<p><strong>Keep systems patched:</strong>
+- Enable automatic updates where possible. For critical systems, test updates in staging first.
+- Regularly update dependencies in your code. Tools like Dependabot can flag outdated packages automatically.</p>
+<p><strong>Minimize what&#x27;s installed:</strong>
+- Remove software you&#x27;re not using. Each installed package is a potential vulnerability.
+- Use lightweight base images for containers.</p>
+<p><strong>Monitor and log everything:</strong>
+- Enable logging on databases, cloud storage, and authentication systems.
+- Keep logs for at least 90 days. If you get breached, you&#x27;ll need to know what happened.
+- Set up alerts for suspicious activity: multiple failed logins, large data exports, new user creation.</p>
+<h3>5. Application security</h3>
+<p><strong>Code and dependencies:</strong>
+- Use HTTPS for all web traffic.
+- Sanitize user input to prevent SQL injection and cross-site scripting (XSS).
+- Keep frameworks and libraries up to date.
+- Run security scans as part of your deployment process.</p>
+<p><strong>Secrets management:</strong>
+- Use a secrets manager (AWS Secrets Manager, HashiCorp Vault) instead of storing credentials in code or configuration files.
+- Rotate database passwords and API keys regularly.
+- Audit who has accessed secrets.</p>
+<p><strong>API security:</strong>
+- Require authentication for every API endpoint that touches sensitive data.
+- Rate-limit APIs to prevent brute-force attacks.
+- Document your APIs so it&#x27;s clear what each endpoint does and who should access it.</p>
+<h3>6. Incident response and monitoring</h3>
+<p><strong>Know when something&#x27;s wrong:</strong>
+- Set up monitoring for CPU, memory, disk usage, and network traffic. Unusual spikes can signal an attack.
+- Monitor application logs for errors and security warnings.
+- Use a service like Sentry or Rollbar to catch errors in production automatically.</p>
+<p><strong>Have a plan before you need it:</strong>
+- Write down what you&#x27;ll do if you notice suspicious activity. Who do you call? What do you check first?
+- If you handle customer data, include breach notification in your plan. Most jurisdictions require you to notify customers within 30 days if data is compromised.
+- Run a mock incident response drill annually.</p>
+<h2>Getting started without getting overwhelmed</h2>
+<p>You don&#x27;t need to do everything at once. Start with these non-negotiables:</p>
+<ol>
+<li><strong>This month:</strong> Enable two-factor authentication on your cloud dashboard and remove old user accounts.</li>
+<li><strong>This quarter:</strong> Encrypt databases and backups, enable logging, and document how you&#x27;ll restore from backups.</li>
+<li><strong>This year:</strong> Review network access, set up monitoring, and test your incident response plan.</li>
+</ol>
+<p>If you&#x27;re managing infrastructure at scale or handling sensitive data (health, finance, government), you&#x27;ll want guidance. This is exactly what <a href="/services.html#security">our cybersecurity team</a> covers, and <a href="/contact.html#book">a quick call</a> will help you figure out where you stand and what should come first.</p>
+<p>The reality is that perfect security doesn&#x27;t exist. What matters is being intentional about your risks, covering the basics consistently, and knowing what you&#x27;d do if something went wrong.</p>
+<p>Cloud security isn&#x27;t something you set once and forget. It&#x27;s a process. But it&#x27;s a process that gets easier the more you do it.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/how-to-build-loyalty-program-keeps-customers-coming-back.html">How to build a loyalty program that keeps customers coming back<span>Jul 23, 2026 · 6 min read</span></a><a href="/blog/digital-transformation-middle-east-trends-opportunities.html">Digital transformation in the Middle East: trends and opportunities<span>Jul 20, 2026 · 6 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>

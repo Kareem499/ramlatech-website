@@ -15,6 +15,190 @@
     <description>An MVP is the smallest thing you can put in front of real users to test your riskiest assumption. Here&#x27;s how to scope one, build it and launch quickly without cutting the wrong corners.</description>
   </item>
   <item>
+    <title>Securing your cloud infrastructure: a practical checklist</title>
+    <link>https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/securing-your-cloud-infrastructure-practical-checklist.html</guid>
+    <pubDate>Thu, 30 Jul 2026 06:00:00 +0000</pubDate>
+    <category>Security</category>
+    <description>Cloud security isn&#x27;t about perfect systems—it&#x27;s about knowing what to protect and doing it consistently. Here&#x27;s a checklist you can actually implement.</description>
+  </item>
+  <item>
+    <title>How to build a loyalty program that keeps customers coming back</title>
+    <link>https://ramlatech.com/blog/how-to-build-loyalty-program-keeps-customers-coming-back.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-build-loyalty-program-keeps-customers-coming-back.html</guid>
+    <pubDate>Thu, 23 Jul 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>A good loyalty program costs less than acquiring new customers but only if you get the mechanics and timing right. Here&#x27;s how to build one that actually works.</description>
+  </item>
+  <item>
+    <title>Digital transformation in the Middle East: trends and opportunities</title>
+    <link>https://ramlatech.com/blog/digital-transformation-middle-east-trends-opportunities.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/digital-transformation-middle-east-trends-opportunities.html</guid>
+    <pubDate>Mon, 20 Jul 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>The Middle East is undergoing rapid digital transformation. We explore the trends reshaping business across the Levant and GCC, and how to position your company to seize the opportunities.</description>
+  </item>
+  <item>
+    <title>How to calculate the ROI of a software investment</title>
+    <link>https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html</guid>
+    <pubDate>Thu, 16 Jul 2026 06:00:00 +0000</pubDate>
+    <category>Budgeting</category>
+    <description>Software spending can feel risky without a clear ROI framework. Learn how to measure whether a custom tool, platform, or integration will actually pay for itself.</description>
+  </item>
+  <item>
+    <title>What is an API integration and why does your business need one</title>
+    <link>https://ramlatech.com/blog/what-is-an-api-integration-and-why-your-business-needs-one.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/what-is-an-api-integration-and-why-your-business-needs-one.html</guid>
+    <pubDate>Thu, 09 Jul 2026 06:00:00 +0000</pubDate>
+    <category>Development</category>
+    <description>API integrations connect your business tools and systems so they talk to each other automatically. Learn what they do, why they matter, and when to invest in them.</description>
+  </item>
+  <item>
+    <title>How AI-powered analytics help you make better business decisions</title>
+    <link>https://ramlatech.com/blog/how-ai-powered-analytics-help-make-better-business-decisions.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-ai-powered-analytics-help-make-better-business-decisions.html</guid>
+    <pubDate>Mon, 06 Jul 2026 06:00:00 +0000</pubDate>
+    <category>AI &amp; Automation</category>
+    <description>AI analytics tools turn raw data into actionable insights automatically. Learn what they can do, where they add real value, and when to implement them.</description>
+  </item>
+  <item>
+    <title>Building a customer portal: features, costs and realistic timelines</title>
+    <link>https://ramlatech.com/blog/building-a-customer-portal-features-costs-timelines.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/building-a-customer-portal-features-costs-timelines.html</guid>
+    <pubDate>Thu, 02 Jul 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>A customer portal saves support time and builds trust, but scope and cost vary wildly. Here&#x27;s what to actually budget for, which features matter, and how long it takes to launch.</description>
+  </item>
+  <item>
+    <title>How to evaluate and choose a mobile app development company</title>
+    <link>https://ramlatech.com/blog/how-to-evaluate-and-choose-a-mobile-app-development-company.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-evaluate-and-choose-a-mobile-app-development-company.html</guid>
+    <pubDate>Thu, 25 Jun 2026 06:00:00 +0000</pubDate>
+    <category>Comparisons</category>
+    <description>Picking the wrong mobile app partner can cost you months and six figures. Here&#x27;s the framework we use to help founders and CEOs make the right choice.</description>
+  </item>
+  <item>
+    <title>Two-factor authentication: a small step that blocks most attacks</title>
+    <link>https://ramlatech.com/blog/two-factor-authentication-blocks-most-attacks.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/two-factor-authentication-blocks-most-attacks.html</guid>
+    <pubDate>Mon, 22 Jun 2026 06:00:00 +0000</pubDate>
+    <category>Security</category>
+    <description>Two-factor authentication stops the vast majority of account takeovers. Here&#x27;s why your team needs it now, and how to roll it out without chaos.</description>
+  </item>
+  <item>
+    <title>What to include in your annual technology budget</title>
+    <link>https://ramlatech.com/blog/what-to-include-in-annual-technology-budget.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/what-to-include-in-annual-technology-budget.html</guid>
+    <pubDate>Thu, 18 Jun 2026 06:00:00 +0000</pubDate>
+    <category>Budgeting</category>
+    <description>A technology budget is more than software licenses. We break down what actually costs money, where most businesses miscalculate, and how to plan for growth.</description>
+  </item>
+  <item>
+    <title>Building internal tools: how to get more done with less budget</title>
+    <link>https://ramlatech.com/blog/building-internal-tools-get-more-done-less-budget.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/building-internal-tools-get-more-done-less-budget.html</guid>
+    <pubDate>Thu, 11 Jun 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>Internal tools automate repetitive work and free up your team to focus on what matters. Here&#x27;s how to build them smartly without breaking the bank.</description>
+  </item>
+  <item>
+    <title>What every founder should know about intellectual property in software</title>
+    <link>https://ramlatech.com/blog/what-every-founder-should-know-about-intellectual-property-i.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/what-every-founder-should-know-about-intellectual-property-i.html</guid>
+    <pubDate>Mon, 08 Jun 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>IP protection in software isn&#x27;t just for big tech companies. Here&#x27;s what founders actually need to know about patents, copyrights, trade secrets, and open-source licensing.</description>
+  </item>
+  <item>
+    <title>How to run a technology audit of your business</title>
+    <link>https://ramlatech.com/blog/how-to-run-a-technology-audit-of-your-business.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-run-a-technology-audit-of-your-business.html</guid>
+    <pubDate>Thu, 04 Jun 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>A technology audit reveals what&#x27;s working, what&#x27;s broken, and what&#x27;s holding you back. Here&#x27;s how to run one without hiring an expensive consultant.</description>
+  </item>
+  <item>
+    <title>Using AI to improve customer support without losing the human touch</title>
+    <link>https://ramlatech.com/blog/using-ai-to-improve-customer-support-without-losing-human-to.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/using-ai-to-improve-customer-support-without-losing-human-to.html</guid>
+    <pubDate>Thu, 28 May 2026 06:00:00 +0000</pubDate>
+    <category>AI &amp; Automation</category>
+    <description>AI can handle routine support tasks and give your team better tools, but the key is knowing what to automate and when to keep humans in the loop. Here&#x27;s how to get it right.</description>
+  </item>
+  <item>
+    <title>How to write an RFP that gets you the right software partner</title>
+    <link>https://ramlatech.com/blog/how-to-write-an-rfp-that-gets-you-the-right-software-partner.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-write-an-rfp-that-gets-you-the-right-software-partner.html</guid>
+    <pubDate>Mon, 25 May 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>An RFP is your best tool for finding the right development partner—but only if you write it well. Here&#x27;s what to include, what to skip, and how to actually get useful proposals back.</description>
+  </item>
+  <item>
+    <title>Hidden costs in software projects nobody warns you about</title>
+    <link>https://ramlatech.com/blog/hidden-costs-in-software-projects.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/hidden-costs-in-software-projects.html</guid>
+    <pubDate>Thu, 21 May 2026 06:00:00 +0000</pubDate>
+    <category>Budgeting</category>
+    <description>Most software budgets are wrong. Here&#x27;s what costs get buried in every project, and how to plan for them honestly.</description>
+  </item>
+  <item>
+    <title>What is DevOps and why it matters for your software project</title>
+    <link>https://ramlatech.com/blog/what-is-devops-why-it-matters-for-your-software-project.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/what-is-devops-why-it-matters-for-your-software-project.html</guid>
+    <pubDate>Thu, 14 May 2026 06:00:00 +0000</pubDate>
+    <category>Development</category>
+    <description>DevOps bridges the gap between building software and running it in production. Here&#x27;s what it means for your project and why it&#x27;s not just for tech companies.</description>
+  </item>
+  <item>
+    <title>How to launch a tech product in a new market</title>
+    <link>https://ramlatech.com/blog/how-to-launch-a-tech-product-in-a-new-market.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-launch-a-tech-product-in-a-new-market.html</guid>
+    <pubDate>Mon, 11 May 2026 06:00:00 +0000</pubDate>
+    <category>Startups</category>
+    <description>Entering a new market with your tech product means more than just shipping code. Here&#x27;s how to research demand, build the right features, and go to market without burning cash.</description>
+  </item>
+  <item>
+    <title>A practical guide to data analytics for small businesses</title>
+    <link>https://ramlatech.com/blog/practical-guide-to-data-analytics-small-businesses.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/practical-guide-to-data-analytics-small-businesses.html</guid>
+    <pubDate>Thu, 07 May 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>Most small businesses have data scattered across email, spreadsheets, and software. Here&#x27;s how to start collecting and using it without overcomplicating things.</description>
+  </item>
+  <item>
+    <title>How to scale your software as your business grows</title>
+    <link>https://ramlatech.com/blog/how-to-scale-your-software-as-your-business-grows.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-scale-your-software-as-your-business-grows.html</guid>
+    <pubDate>Thu, 30 Apr 2026 06:00:00 +0000</pubDate>
+    <category>Strategy</category>
+    <description>Your software that works for ten customers often breaks at a hundred. Here&#x27;s how to plan for growth, avoid expensive rewrites, and keep pace with your business.</description>
+  </item>
+  <item>
+    <title>AI chatbots for customer service: are they worth the investment</title>
+    <link>https://ramlatech.com/blog/ai-chatbots-for-customer-service-worth-investment.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/ai-chatbots-for-customer-service-worth-investment.html</guid>
+    <pubDate>Mon, 27 Apr 2026 06:00:00 +0000</pubDate>
+    <category>AI &amp; Automation</category>
+    <description>AI chatbots promise faster responses and lower costs, but they&#x27;re not right for every business. Here&#x27;s how to decide if one makes sense for you, and what to expect when you build one.</description>
+  </item>
+  <item>
+    <title>How to estimate software development costs without getting burned</title>
+    <link>https://ramlatech.com/blog/how-to-estimate-software-development-costs.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-estimate-software-development-costs.html</guid>
+    <pubDate>Thu, 23 Apr 2026 06:00:00 +0000</pubDate>
+    <category>Budgeting</category>
+    <description>Most founders and operations leaders underestimate software development costs by 30–50%. Here&#x27;s how to get real numbers and protect your budget.</description>
+  </item>
+  <item>
+    <title>How to scope an MVP that investors take seriously</title>
+    <link>https://ramlatech.com/blog/how-to-scope-an-mvp-that-investors-take-seriously.html</link>
+    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-scope-an-mvp-that-investors-take-seriously.html</guid>
+    <pubDate>Mon, 20 Apr 2026 06:00:00 +0000</pubDate>
+    <category>Startups</category>
+    <description>Investors don&#x27;t fund ideas—they fund evidence. Learn how to design an MVP that proves your concept works, shows you understand your market, and demonstrates that you can execute.</description>
+  </item>
+  <item>
     <title>Stripe vs PayPal vs custom payment integration: what you actually need</title>
     <link>https://ramlatech.com/blog/stripe-vs-paypal-vs-custom-payment-integration.html</link>
     <guid isPermaLink="true">https://ramlatech.com/blog/stripe-vs-paypal-vs-custom-payment-integration.html</guid>
@@ -61,190 +245,6 @@
     <pubDate>Mon, 30 Mar 2026 06:00:00 +0000</pubDate>
     <category>Development</category>
     <description>You don&#x27;t need to write tests to make good decisions about them. Here&#x27;s what each kind of testing catches, how much to invest in it, and what to ask your development team.</description>
-  </item>
-  <item>
-    <title>How to set a realistic technology budget for your startup</title>
-    <link>https://ramlatech.com/blog/realistic-technology-budget-for-your-startup.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/realistic-technology-budget-for-your-startup.html</guid>
-    <pubDate>Thu, 26 Mar 2026 06:00:00 +0000</pubDate>
-    <category>Budgeting</category>
-    <description>Most startup tech budgets cover version one and forget everything after it. Here is a practical way to plan for building, running, maintaining, securing and leading your product within your runway.</description>
-  </item>
-  <item>
-    <title>iOS vs Android: should you build for both or choose one first</title>
-    <link>https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/ios-vs-android-build-for-both-or-choose-one-first.html</guid>
-    <pubDate>Mon, 23 Mar 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>iPhone first, Android first, or both at once? A practical comparison of store fees, launch rules, testing effort and cross-platform options to help you choose.</description>
-  </item>
-  <item>
-    <title>What is a software audit and when does your business need one</title>
-    <link>https://ramlatech.com/blog/what-is-a-software-audit-and-when-you-need-one.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/what-is-a-software-audit-and-when-you-need-one.html</guid>
-    <pubDate>Thu, 19 Mar 2026 06:00:00 +0000</pubDate>
-    <category>Development</category>
-    <description>A software audit is an independent check of the code, architecture and processes behind your product. Here is what it covers, what it costs you in time, and the moments when it is worth doing.</description>
-  </item>
-  <item>
-    <title>Automating repetitive business tasks: where to start</title>
-    <link>https://ramlatech.com/blog/automating-repetitive-business-tasks-where-to-start.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/automating-repetitive-business-tasks-where-to-start.html</guid>
-    <pubDate>Mon, 16 Mar 2026 06:00:00 +0000</pubDate>
-    <category>AI &amp; Automation</category>
-    <description>Most teams know they waste hours on copy-paste work but don&#x27;t know which task to automate first. Here&#x27;s a practical way to find, score and pilot your first automation without overspending.</description>
-  </item>
-  <item>
-    <title>How to protect your team from phishing attacks</title>
-    <link>https://ramlatech.com/blog/how-to-protect-your-team-from-phishing-attacks.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-protect-your-team-from-phishing-attacks.html</guid>
-    <pubDate>Thu, 12 Mar 2026 06:00:00 +0000</pubDate>
-    <category>Security</category>
-    <description>Phishing goes after people, not servers. Here is a practical, layered plan to protect your team: account settings, email checks, payment rules, training and a simple plan for when someone clicks.</description>
-  </item>
-  <item>
-    <title>Clutch vs GoodFirms vs referrals: how to find a software agency</title>
-    <link>https://ramlatech.com/blog/clutch-vs-goodfirms-vs-referrals-find-a-software-agency.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/clutch-vs-goodfirms-vs-referrals-find-a-software-agency.html</guid>
-    <pubDate>Mon, 09 Mar 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>Clutch, GoodFirms and personal referrals each give you a different shortlist, and each has blind spots. Here is how each one works and how to combine them into a hiring process you can trust.</description>
-  </item>
-  <item>
-    <title>How AI is quietly transforming small business operations</title>
-    <link>https://ramlatech.com/blog/how-ai-is-quietly-transforming-small-business-operations.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/how-ai-is-quietly-transforming-small-business-operations.html</guid>
-    <pubDate>Thu, 05 Mar 2026 06:00:00 +0000</pubDate>
-    <category>AI &amp; Automation</category>
-    <description>For most small businesses, AI isn&#x27;t showing up as robots or big strategy decks. It&#x27;s showing up in inboxes, invoices and scheduling. Here&#x27;s where it helps, where it doesn&#x27;t, and how to get started without wasting money.</description>
-  </item>
-  <item>
-    <title>Cybersecurity basics every small business needs to know</title>
-    <link>https://ramlatech.com/blog/cybersecurity-basics-every-small-business-needs-to-know.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/cybersecurity-basics-every-small-business-needs-to-know.html</guid>
-    <pubDate>Mon, 02 Mar 2026 06:00:00 +0000</pubDate>
-    <category>Security</category>
-    <description>Small businesses usually get hit because they are easy targets, not because they are valuable ones. These are the basics that close the most common gaps, in the order we would tackle them.</description>
-  </item>
-  <item>
-    <title>How much should you budget for ongoing software maintenance</title>
-    <link>https://ramlatech.com/blog/how-much-to-budget-for-software-maintenance.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/how-much-to-budget-for-software-maintenance.html</guid>
-    <pubDate>Thu, 26 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Budgeting</category>
-    <description>Launch is the down payment, not the final bill. Here&#x27;s a practical way to estimate what your software will cost to keep running safely each year, plus how to spend that money well.</description>
-  </item>
-  <item>
-    <title>WordPress vs a custom-built website: when to invest in your own</title>
-    <link>https://ramlatech.com/blog/wordpress-vs-custom-built-website.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/wordpress-vs-custom-built-website.html</guid>
-    <pubDate>Mon, 23 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>WordPress is a strong default for content-driven sites, but it can strain once your website starts running part of your business. Here&#x27;s an honest look at WordPress, headless WordPress and custom builds, and how to choose.</description>
-  </item>
-  <item>
-    <title>Building a SaaS product: a step-by-step guide for founders</title>
-    <link>https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/building-a-saas-product-step-by-step-guide-for-founders.html</guid>
-    <pubDate>Thu, 19 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Startups</category>
-    <description>Building a SaaS product means more than writing code. This guide takes you through validation, pricing, MVP scope, the SaaS-specific technical decisions, choosing a team, launch and running costs, in the order founders should face them.</description>
-  </item>
-  <item>
-    <title>How to choose the right tech stack for your next project</title>
-    <link>https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-choose-the-right-tech-stack.html</guid>
-    <pubDate>Mon, 16 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Development</category>
-    <description>Your tech stack decides how fast you can ship, who you can hire and what you&#x27;ll pay for years. Here is a practical way for non-engineers to choose one with confidence.</description>
-  </item>
-  <item>
-    <title>Nearshore vs offshore vs onshore development: a cost comparison</title>
-    <link>https://ramlatech.com/blog/nearshore-vs-offshore-vs-onshore-development-cost.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/nearshore-vs-offshore-vs-onshore-development-cost.html</guid>
-    <pubDate>Thu, 12 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>Hourly rates only tell part of the story. Here&#x27;s what onshore, nearshore and offshore development really cost in 2026, and when each one is the right call.</description>
-  </item>
-  <item>
-    <title>A practical introduction to APIs for non-technical founders</title>
-    <link>https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/practical-introduction-to-apis-for-non-technical-founders.html</guid>
-    <pubDate>Mon, 09 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Development</category>
-    <description>&quot;We&#x27;ll just use their API&quot; comes up in almost every product meeting. This plain-English guide covers what APIs are, the words you&#x27;ll hear, and the questions to ask before your product depends on one.</description>
-  </item>
-  <item>
-    <title>What does a CTO actually do and when do you need one</title>
-    <link>https://ramlatech.com/blog/what-does-a-cto-actually-do-and-when-do-you-need-one.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/what-does-a-cto-actually-do-and-when-do-you-need-one.html</guid>
-    <pubDate>Thu, 05 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Startups</category>
-    <description>The CTO title means very different things at a three-person startup and a 200-person company. Here is what the job involves at each stage, the signs you need one, and the options besides a full-time hire.</description>
-  </item>
-  <item>
-    <title>React vs Angular vs Vue: which frontend framework fits your project</title>
-    <link>https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/react-vs-angular-vs-vue-which-frontend-framework-fits.html</guid>
-    <pubDate>Mon, 02 Feb 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>All three frameworks are mature and capable. This guide helps founders and product leaders pick the one that fits their team, product lifespan and hiring market.</description>
-  </item>
-  <item>
-    <title>How to validate your startup idea before writing code</title>
-    <link>https://ramlatech.com/blog/validate-startup-idea-before-writing-code.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/validate-startup-idea-before-writing-code.html</guid>
-    <pubDate>Thu, 29 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Startups</category>
-    <description>Code is the most expensive way to find out whether anyone wants your product. Here&#x27;s a practical, step-by-step way to test your startup idea first, using interviews, landing pages, manual services and pre-sales.</description>
-  </item>
-  <item>
-    <title>Why startups fail: the 7 most common technical mistakes</title>
-    <link>https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/why-startups-fail-7-common-technical-mistakes.html</guid>
-    <pubDate>Mon, 26 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Startups</category>
-    <description>Code is rarely the only reason a startup dies, but early technical choices often turn a problem you could survive into one you can&#x27;t. Here are the seven mistakes we see most, and how to avoid them without being an engineer.</description>
-  </item>
-  <item>
-    <title>The true cost of building a mobile app in 2026</title>
-    <link>https://ramlatech.com/blog/true-cost-of-building-a-mobile-app-2026.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/true-cost-of-building-a-mobile-app-2026.html</guid>
-    <pubDate>Thu, 22 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>The build is only part of the bill. Here&#x27;s what a mobile app really costs in 2026, from store fees and hosting to maintenance, and how no-code, freelancers, agencies and in-house teams compare.</description>
-  </item>
-  <item>
-    <title>How to write a software requirements document that works</title>
-    <link>https://ramlatech.com/blog/how-to-write-a-software-requirements-document-that-works.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/how-to-write-a-software-requirements-document-that-works.html</guid>
-    <pubDate>Mon, 19 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Development</category>
-    <description>Most requirements documents are either too vague to build from or too long to read. Here is what to include, what to leave out and how to write requirements a team can build and test.</description>
-  </item>
-  <item>
-    <title>What is digital transformation and does your company need it</title>
-    <link>https://ramlatech.com/blog/what-is-digital-transformation-does-your-company-need-it.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/what-is-digital-transformation-does-your-company-need-it.html</guid>
-    <pubDate>Thu, 15 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Strategy</category>
-    <description>Digital transformation is not about buying more software. It means changing how your business works. Here is a plain-English explanation, the signs that you need it, and the cases where you can safely leave it alone.</description>
-  </item>
-  <item>
-    <title>In-house development vs outsourcing: a practical guide</title>
-    <link>https://ramlatech.com/blog/in-house-development-vs-outsourcing-practical-guide.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/in-house-development-vs-outsourcing-practical-guide.html</guid>
-    <pubDate>Mon, 12 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Comparisons</category>
-    <description>Should you hire your own developers or outsource? A clear look at real costs, speed, control and when each model (or a hybrid of both) is the better choice.</description>
-  </item>
-  <item>
-    <title>5 signs your business needs custom software</title>
-    <link>https://ramlatech.com/blog/5-signs-your-business-needs-custom-software.html</link>
-    <guid isPermaLink="true">https://ramlatech.com/blog/5-signs-your-business-needs-custom-software.html</guid>
-    <pubDate>Thu, 08 Jan 2026 06:00:00 +0000</pubDate>
-    <category>Strategy</category>
-    <description>Off-the-shelf tools are the right default for most businesses, but not forever. Here are five clear signs you have outgrown them, plus an honest look at when custom software is not worth it.</description>
   </item>
 </channel>
 </rss>

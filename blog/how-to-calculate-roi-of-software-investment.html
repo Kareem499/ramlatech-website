@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to calculate the ROI of a software investment | Ramlatech Blog</title>
+<meta name="description" content="Learn how to measure software ROI with frameworks that work for startups and SMEs. Calculate payback periods, lifetime value, and cost avoidance." />
+<meta name="author" content="Ramlatech Team" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html" />
+<meta property="og:title" content="How to calculate the ROI of a software investment" />
+<meta property="og:description" content="Learn how to measure software ROI with frameworks that work for startups and SMEs. Calculate payback periods, lifetime value, and cost avoidance." />
+<meta property="og:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<meta property="og:site_name" content="Ramlatech" />
+<meta property="article:published_time" content="2026-07-16T06:00:00Z" />
+<meta property="article:section" content="Budgeting" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@ramlatech" />
+<meta name="twitter:title" content="How to calculate the ROI of a software investment" />
+<meta name="twitter:description" content="Learn how to measure software ROI with frameworks that work for startups and SMEs. Calculate payback periods, lifetime value, and cost avoidance." />
+<meta name="twitter:image" content="https://ramlatech.com/assets/og-card.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to calculate the ROI of a software investment",
+      "description": "Learn how to measure software ROI with frameworks that work for startups and SMEs. Calculate payback periods, lifetime value, and cost avoidance.",
+      "datePublished": "2026-07-16T06:00:00Z",
+      "url": "https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html",
+      "mainEntityOfPage": "https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html",
+      "image": "https://ramlatech.com/assets/og-card.jpg",
+      "wordCount": 1236,
+      "articleSection": "Budgeting",
+      "author": {
+        "@type": "Organization",
+        "name": "Ramlatech Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ramlatech",
+        "url": "https://ramlatech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ramlatech.com/assets/logo-navy.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ramlatech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ramlatech.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Budgeting",
+          "item": "https://ramlatech.com/blog/category/budgeting.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How to calculate the ROI of a software investment",
+          "item": "https://ramlatech.com/blog/how-to-calculate-roi-of-software-investment.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="/assets/mark-navy.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" />
+<link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+<link rel="stylesheet" href="/main.css" />
+<link rel="alternate" type="application/rss+xml" title="Ramlatech Blog" href="/blog/feed.xml" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KXS97MYKLJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KXS97MYKLJ');</script>
+<style>
+.post-hero{background:linear-gradient(150deg,#0a1c33 0%,#0E1F38 60%,#0d2840 100%);padding:10rem 0 4.5rem}
+.post-hero .wrap,.post-main .wrap{max-width:760px;margin:0 auto;padding:0 5%}
+.crumbs{font-family:var(--font-mono);font-size:.78rem;color:rgba(250,248,244,.55);margin-bottom:1.5rem}
+.crumbs a{color:rgba(250,248,244,.8)}.crumbs a:hover{color:var(--gold)}
+.post-cat{font-family:var(--font-display);font-size:.75rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3ecfcf}
+.post-cat.gold{color:var(--gold)}.post-cat.navy{color:#9fb3cf}.post-cat.olive{color:#8fc086}
+.post-hero h1{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--pearl);letter-spacing:-.03em;line-height:1.12;margin:.75rem 0 1.25rem}
+.post-hero .meta{font-size:.88rem;color:rgba(250,248,244,.65)}
+.post-main{background:var(--pearl);padding:3.5rem 0 5rem}
+.post-cover{width:100%;height:auto;border-radius:16px;margin-bottom:2.5rem;display:block}
+.article{font-size:1.06rem;line-height:1.8;color:var(--ink)}
+.article h2{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin:2.6rem 0 1rem}
+.article h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin:2rem 0 .75rem}
+.article h4{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin:1.5rem 0 .5rem}
+.article p{margin:0 0 1.25rem}
+.article ul,.article ol{margin:0 0 1.4rem 1.4rem;padding:0}.article ul{list-style:disc}.article ol{list-style:decimal}
+.article li{margin:.4rem 0}
+.article a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.article a:hover{color:var(--navy)}
+.article blockquote{border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0;color:var(--stone);font-style:italic}
+.article code{font-family:var(--font-mono);font-size:.9em;background:rgba(14,31,56,.06);padding:.1em .35em;border-radius:4px}
+.article pre{background:var(--navy);color:#e8eef6;padding:1.1rem 1.25rem;border-radius:12px;overflow-x:auto;margin:0 0 1.5rem}
+.article pre code{background:none;padding:0;color:inherit}
+.article img{max-width:100%;height:auto;border-radius:12px;margin:1rem 0}
+.article hr{border:0;border-top:1px solid rgba(14,31,56,.12);margin:2.5rem 0}
+.article table{width:100%;border-collapse:collapse;margin:0 0 1.75rem;font-size:.95rem;display:block;overflow-x:auto}
+.article th,.article td{border:1px solid rgba(14,31,56,.12);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.article th{background:rgba(14,31,56,.05);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.post-cta{margin-top:3.5rem;background:var(--navy);border-radius:18px;padding:2.25rem;color:var(--pearl)}
+.post-cta h2{font-family:var(--font-display);font-size:1.4rem;font-weight:700;margin-bottom:.6rem;color:var(--pearl)}
+.post-cta p{color:rgba(250,248,244,.7);margin-bottom:1.25rem;line-height:1.7}
+.more-posts{margin-top:3.5rem}
+.more-posts h2{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1rem}
+.more-posts a{display:block;padding:.9rem 0;border-top:1px solid rgba(14,31,56,.08);font-family:var(--font-display);font-weight:600;color:var(--navy)}
+.more-posts a:hover{color:var(--teal)}
+.more-posts span{display:block;font-family:var(--font-mono);font-size:.72rem;font-weight:400;color:var(--stone);margin-top:.2rem}
+</style>
+</head>
+<body>
+<nav id="main-nav">
+  <a href="/index.html" class="nav-logo"><img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" width="499" height="128" /></a>
+  <div class="nav-links">
+    <a href="/index.html" data-i18n="nav.home">Home</a>
+    <a href="/about.html" data-i18n="nav.about">About</a>
+    <a href="/manifesto.html">Manifesto</a>
+    <a href="/services.html" data-i18n="nav.services">Services</a>
+    <a href="/blog.html" data-i18n="nav.blog">Blog</a>
+    <a href="/contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="/contact.html#book" class="nav-cta" data-i18n="nav.book">Book a Call</a>
+  </div>
+  <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">العربية</button>
+  <div class="nav-burger"><span></span><span></span><span></span></div>
+</nav>
+<header class="post-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="/index.html">Home</a> / <a href="/blog.html">Blog</a> / <a href="/blog/category/budgeting.html">Budgeting</a></div>
+    <div class="post-cat navy">Budgeting</div>
+    <h1>How to calculate the ROI of a software investment</h1>
+    <div class="meta">Ramlatech Team · Jul 16, 2026 · 5 min read</div>
+  </div>
+</header>
+<main class="post-main">
+  <div class="wrap">
+    
+    <article class="article">
+<p>Most software investments don&#x27;t come with an obvious return. You can&#x27;t point to a line on your P&amp;L and say &quot;that&#x27;s the revenue from our new CRM.&quot; So how do you know whether spending $50,000 on custom software, or $5,000 a month on a platform, is actually worth it?</p>
+<p>The answer isn&#x27;t a single ROI number. It&#x27;s a framework that lets you think clearly about costs, benefits, and risk—so you can make confident decisions.</p>
+<h2>Why standard ROI formulas don&#x27;t work for software</h2>
+<p>The classic ROI formula is straightforward: (Gain − Cost) ÷ Cost × 100 = ROI%. But software benefits aren&#x27;t always financial gains. Sometimes you&#x27;re buying efficiency. Sometimes you&#x27;re preventing problems. Sometimes you&#x27;re building capability that pays off over years, not months.</p>
+<p>A tool that saves your team four hours a week is valuable—but the value depends on your salary costs, how well the team uses that time, and whether those hours turn into real revenue or just nicer emails. The math gets fuzzy quickly.</p>
+<p>That&#x27;s not an excuse to skip the analysis. It&#x27;s a reason to think about software ROI differently.</p>
+<h2>Three types of software benefits</h2>
+<p>Before you calculate anything, name what you expect from this investment.</p>
+<p><strong>Revenue generation</strong> is clearest. A new e-commerce platform, payment gateway integration, or marketing automation tool that directly brings in sales. If you build a customer portal that closes deals 20% faster, that&#x27;s measurable. If you add a subscription feature that creates recurring revenue, track it.</p>
+<p><strong>Cost reduction</strong> is what most software actually delivers. Time savings. Fewer errors. Less manual work. Reduced support tickets. Lower hosting costs. These are real, but they require honest estimation. The team will find new things to do with saved time—that&#x27;s not wasted value, but it means the savings aren&#x27;t cash you pocket.</p>
+<p><strong>Risk reduction and capability</strong> are hardest to quantify but often the most important. Compliance software keeps you out of trouble. Security tools protect your reputation. Data analytics lets you spot problems before they become crises. A proper backup system prevents catastrophic data loss. These don&#x27;t generate revenue, but the cost of not having them can be devastating.</p>
+<p>Each type needs a different measurement approach.</p>
+<h2>Measuring revenue-focused software</h2>
+<p>This is the simplest case. Track what changes:</p>
+<ul>
+<li>How many additional customers or transactions can you close?</li>
+<li>How much faster do deals move through the pipeline?</li>
+<li>What is the average deal value?</li>
+<li>How much of that additional revenue is actually profit?</li>
+</ul>
+<p>If you&#x27;re confident in these numbers, calculate:</p>
+<p><strong>Additional Annual Profit</strong> = (New customers per year × Average profit per customer) − Investment Cost</p>
+<p>If a new sales tool helps you close 10 extra clients per year, each worth $5,000 profit, and the tool costs $12,000 a year, your first-year net is $38,000. After that, you recoup the investment and get pure profit.</p>
+<p>The harder part: distinguishing between correlation and causation. The sales went up, but did the software do it? Or did you hire a better salesperson? Or was the market just better? Build in a confidence level. If you&#x27;re 70% confident the tool caused the uplift, adjust your estimate.</p>
+<h2>Measuring efficiency gains</h2>
+<p>Time is your most honest cost measure. When someone says a tool will &quot;save time,&quot; push for specifics:</p>
+<ul>
+<li>How many hours per week, per person, actually get saved?</li>
+<li>How many people use it?</li>
+<li>Does that time disappear, or do you redirect it to higher-value work?</li>
+</ul>
+<p>If your accountant spends 10 hours a week on manual data entry, and new software cuts that to 2 hours, that&#x27;s 8 hours back. At a fully-loaded cost of $50/hour (salary plus benefits and overhead), that&#x27;s $400 per week, or roughly $20,000 per year in freed-up capacity.</p>
+<p><strong>Capacity Redeployment Framework:</strong>
+- If those 8 hours let you delay hiring a second accountant for 2 years, calculate the salary savings.
+- If those 8 hours let your accountant focus on tax strategy (billable at higher rates), track the difference.
+- If those 8 hours just disappear into email and meetings, the value is lower—but it still exists (less stress, fewer errors, better morale).</p>
+<p>Don&#x27;t claim 100% of time savings as revenue. Use 50–70% as a reasonable recovery rate.</p>
+<h2>Measuring risk and capability</h2>
+<p>These require scenario thinking, not point estimates.</p>
+<p>For compliance and security: What&#x27;s the cost of failure? If your business could be fined $100,000 for data mishandling, and proper tools reduce that risk from 5% to 0.1%, the expected value saved is roughly $5,000 per year. If the tool costs $3,000 a year, it&#x27;s a good investment.</p>
+<p>For operational resilience: What happens if your system breaks? If your e-commerce site going down for a day costs you $10,000 in lost sales, and proper backup and monitoring tools reduce downtime risk, estimate the annual value.</p>
+<p>For data and insight: If <a href="/blog/practical-guide-to-data-analytics-small-businesses.html">data analytics</a> help you spot a 5% improvement in customer retention, calculate the lifetime impact. For a $10 million revenue business with 20% annual churn, a 5% improvement in retention might be worth $500,000 over three years.</p>
+<h2>Building your ROI model</h2>
+<p>Here&#x27;s a simple template:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Year 1</th>
+<th>Year 2</th>
+<th>Year 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Software cost (annual)</td>
+<td>$12,000</td>
+<td>$12,000</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td>Implementation &amp; training</td>
+<td>$5,000</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Revenue lift</td>
+<td>$0</td>
+<td>$20,000</td>
+<td>$30,000</td>
+</tr>
+<tr>
+<td>Efficiency gains (at 60% recovery)</td>
+<td>$12,000</td>
+<td>$12,000</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td><strong>Total benefit</strong></td>
+<td>$12,000</td>
+<td>$32,000</td>
+<td>$42,000</td>
+</tr>
+<tr>
+<td><strong>Net benefit</strong></td>
+<td><strong>−$5,000</strong></td>
+<td><strong>$20,000</strong></td>
+<td><strong>$30,000</strong></td>
+</tr>
+<tr>
+<td><strong>Cumulative ROI</strong></td>
+<td><strong>−$5,000</strong></td>
+<td><strong>$15,000</strong></td>
+<td><strong>$45,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Your payback period is around 18 months. After that, the investment keeps paying dividends.</p>
+<h2>Common pitfalls to avoid</h2>
+<p><strong>Overstating time savings.</strong> People are optimistic. If someone says a tool saves 20 hours a week, they usually mean it <em>could</em>, not that it <em>will</em>. Ask for pilot data or a trial period.</p>
+<p><strong>Forgetting ongoing costs.</strong> Software isn&#x27;t a one-time purchase. Add annual licensing, maintenance, support, hosting, training, and integration work. <a href="/blog/hidden-costs-in-software-projects.html">Hidden costs in software projects</a> are real.</p>
+<p><strong>Ignoring implementation friction.</strong> Even great software costs time and disruption to roll out. New tools slow teams down initially. Factor in a 3–6 month ramp-up period where efficiency actually dips before it recovers.</p>
+<p><strong>Assuming no alternatives.</strong> If a $500/month SaaS tool saves you $1,000 a month, that&#x27;s good. But is there a $200/month alternative? Could you solve 80% of the problem with a cheaper tool? Consider whether custom software makes sense for your use case.</p>
+<h2>When ROI is impossible to calculate</h2>
+<p>Sometimes you have to make a judgment call. A new project management tool might make your team happier and more organised, but proving it increased revenue is guesswork. In these cases:</p>
+<ul>
+<li>Set a maximum budget you&#x27;re willing to spend on &quot;uncertain&quot; improvements.</li>
+<li>Commit to a trial period (3 months) with clear success metrics.</li>
+<li>Revisit the decision after 6 months with real data.</li>
+</ul>
+<p>If you&#x27;re unsure whether to build, buy, or outsource a solution, <a href="/contact.html#book">book a free consultation</a> with us—we&#x27;ve helped many companies think through these trade-offs with their real numbers.</p>
+<h2>The real purpose of ROI calculation</h2>
+<p>ROI analysis isn&#x27;t about proving you&#x27;re right. It&#x27;s about naming your assumptions clearly so you can test them and adjust course if needed.</p>
+<p>The best software decisions come from founders who understand their own numbers well enough to say: &quot;We expect this to save 5 hours a week because X, Y, and Z. If it doesn&#x27;t, here&#x27;s how we&#x27;ll know and what we&#x27;ll do.&quot; That clarity beats a polished spreadsheet every time.</p>
+<p>Start with your most honest estimates. Run the numbers. Build in a 20–30% buffer for uncertainty. Then make the call and check back in six months.</p>
+    </article>
+    <div class="post-cta">
+      <h2>Planning something similar?</h2>
+      <p>Talk it through with our team — a free 30-minute call, no pitch, just an honest view of what it would take.</p>
+      <a href="/contact.html#book" class="btn btn-primary">Book a free consultation →</a>
+    </div>
+    <div class="more-posts"><h2>More from the blog</h2><a href="/blog/what-is-an-mvp-how-to-build-one-fast.html">What is an MVP? How to Build One and Get to Market Fast<span>Nov 22, 2026 · 7 min read</span></a><a href="/blog/securing-your-cloud-infrastructure-practical-checklist.html">Securing your cloud infrastructure: a practical checklist<span>Jul 30, 2026 · 5 min read</span></a><a href="/blog/how-to-build-loyalty-program-keeps-customers-coming-back.html">How to build a loyalty program that keeps customers coming back<span>Jul 23, 2026 · 6 min read</span></a><a href="/blog.html">All articles →</a></div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-nav.png" alt="Ramlatech boutique software agency logo" style="height:64px;width:auto;" width="499" height="128" loading="lazy" />
+        <p data-i18n="footer.tagline">Rooted in Heritage. Driven by Innovation. A software agency built from Ramla, Palestine — delivering transformative technology to the world.</p>
+        <form class="footer-nl-form" data-newsletter="footer" action="https://assets.mailerlite.com/jsonp/2267517/forms/184727574659729402/subscribe" method="POST">
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+          <label class="sr-only" for="nl-footer-email-post">Email</label>
+          <input type="email" id="nl-footer-email-post" name="fields[email]" required placeholder="Newsletter email" aria-label="Email" class="footer-nl-input" autocomplete="email" data-i18n-ph="footer.nl_ph">
+          <button type="submit" class="footer-nl-btn">→</button>
+        </form>
+        <div class="footer-nl-success" data-i18n="nl.success">Thanks — check your inbox to confirm.</div>
+        <div class="footer-social" style="margin-top:1.25rem;">
+  <a href="https://www.linkedin.com/company/ramlatech" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+  <a href="https://x.com/ramlatech" target="_blank" rel="noopener noreferrer" title="X">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ramlatech" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </a>
+</div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer.company">Company</h4><a href="/about.html" data-i18n="footer.about_us">About Us</a><a href="/manifesto.html">Manifesto</a><a href="/about.html#values" data-i18n="footer.our_values">Our Values</a><a href="/about.html#story" data-i18n="footer.our_story">Our Story</a><a href="/contact.html" data-i18n="footer.f_contact">Contact</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.services">Services</h4><a href="/services.html#mobile" data-i18n="footer.mobile_dev">Mobile Dev</a><a href="/services.html#web" data-i18n="footer.web_dev">Web Dev</a><a href="/services.html#ai" data-i18n="footer.ai">AI & Automation</a><a href="/services.html#security" data-i18n="footer.security">Cybersecurity</a><a href="/services.html" data-i18n="footer.all_svcs">All Services</a></div>
+      <div class="footer-col"><h4 data-i18n="footer.get_started">Get Started</h4><a href="/contact.html#book" data-i18n="footer.book_cons">Book a Consultation</a><a href="/contact.html#rfp" data-i18n="footer.submit_rfp">Submit an RFP</a><a href="/contact.html" data-i18n="footer.contact_us">Contact Us</a><a href="mailto:hello@ramlatech.com">hello@ramlatech.com</a></div>
+    </div>
+    <div class="act-plus-bar">
+      <img src="/assets/assetsact-plus-logo-transparent.svg" alt="ACT Plus Digital Solutions" class="act-plus-logo-img" />
+      <span class="act-plus-text">A specialized division of <strong>ACT Plus Digital Solutions</strong></span>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 Ramlatech. All rights reserved.</span>
+      <span style="font-family:var(--font-mono);font-size:0.8rem;color:rgba(255,255,255,0.3);" data-i18n="footer.mono">ramlatech.com · Software Agency · Est. Palestine</span>
+    </div>
+  </div>
+</footer>
+<script src="/main.js" defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript" defer></script>
+<script src="/lang.js" defer></script>
+</body>
+</html>
