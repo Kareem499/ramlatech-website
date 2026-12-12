@@ -174,7 +174,7 @@ def generate_with_claude(system: str, user: str, comparison: bool) -> tuple[dict
 
     for _ in range(8):  # continuations for pause_turn / a missing submit call
         try:
-            response = client.beta.messages.create(
+            kwargs = dict(
                 model=MODEL,
                 max_tokens=16000,
                 betas=["server-side-fallback-2026-07-01"],
@@ -182,9 +182,11 @@ def generate_with_claude(system: str, user: str, comparison: bool) -> tuple[dict
                 system=system,
                 tools=tools,
                 tool_choice={"type": "auto"},
-                output_config={"effort": "high"},
                 messages=messages,
             )
+            if "haiku" not in MODEL:
+                kwargs["output_config"] = {"effort": "high"}
+            response = client.beta.messages.create(**kwargs)
         except anthropic.AuthenticationError:
             raise SystemExit("ANTHROPIC_API_KEY is missing or invalid — add it as a GitHub Actions secret.")
         except anthropic.RateLimitError as e:
